@@ -1,0 +1,661 @@
+[
+ {
+  "record": "attack",
+  "date": "2026-11-22",
+  "actor": "Iran",
+  "type": "artillery",
+  "place": "Serçûrî area, Merîwan (Marivan)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.52,
+  "lon": 46.18,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "ANF, citing a statement by the Eastern Kurdistan Defence Units (YRK) on 22 November, reported that Iranian state forces again shelled the Serçûrî area of Merîwan with drones and 120 mm mortars fired from the military base in Derê village and nearby positions, damaging the land, natural resources and wildlife; the YRK reported no losses. The exact date of the shelling was not given.",
+  "sources": [
+   {
+    "title": "ANF: YRK reports ongoing attacks by the Iranian regime in East Kurdistan",
+    "url": "https://english.anf-news.com/kurdistan/yrk-reports-ongoing-attacks-by-the-iranian-regime-in-east-kurdistan-88303"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-23",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Awdenan (Abdanan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 32.99,
+  "lon": 47.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw, Kurdpa and KHRN reported that Iranian security forces arrested three more Kurds in Awdenan on the night of 23 November without warrants: Omid Azimi (17 according to Kurdpa), Taha Sabzi, 15, and Ali Karimi, whose family home was raided the next morning, where Kurdpa said he was beaten and tortured in front of his family. All three were taken to undisclosed locations amid the crackdown on protests over the deaths of 13 workers in a bus crash; Hengaw put the number detained in the city at at least 21.",
+  "sources": [
+   {
+    "title": "Hengaw: Abdanan arrests rise to 21 as security forces detain three more, including a minor",
+    "url": "https://hengaw.org/en/content/news-detention-2026-11-24-18291"
+   },
+   {
+    "title": "Kurdpa: Abdanan, three more detained including two minors, detainees reach 18",
+    "url": "https://kurdpa.net/news/2026-11-24-61698"
+   },
+   {
+    "title": "KHRN: Seven Kurdish citizens arrested in Ilam, Khuzestan provinces",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/11/25/seven-kurdish-citizens-arrested-in-ilam-khuzestan-provinces"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-23",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Serdeşt (Sardasht)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 36.155,
+  "lon": 45.48,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa, KHRN and Hengaw reported that IRGC Intelligence forces arrested Kurdish artist Shorsh Abubakri ('Shoreswar') in a raid on his home in Serdeşt at 7 am on 23 November, and on the same day arrested Osman Qaderi, 50, and his son Bakhtiar Qaderi, 26, from Swerve village in the Rabat area, transferring them to an IRGC detention facility in Ûrmiye. All were held without warrants; the reasons for the arrests and any charges are not known.",
+  "sources": [
+   {
+    "title": "Kurdpa: Sardasht; rearrest of Kurdish artist Shorsh Abubakri by security forces",
+    "url": "https://kurdpa.net/en/news/2026-11-27-61709"
+   },
+   {
+    "title": "KHRN: IRGC intelligence forces arrest Kurdish artist in Sardasht",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/11/23/irgc-intelligence-forces-arrest-kurdish-artist-in-sardasht"
+   },
+   {
+    "title": "Hengaw: IRGC arrests Osman Qaderi and his son Bakhtiar in Sardasht",
+    "url": "https://hengaw.org/en/content/news-detention-2026-11-28-18316"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-23",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Ûrmiye (Urmia), West Azerbaijan province",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 37.55,
+  "lon": 45.07,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "Rudaw reported that Iran's Intelligence Ministry announced on 23 November the arrest of 33 people and the seizure of 253 firearms in West Azerbaijan province, accusing 27 of belonging to four armed 'separatist' cells in an alleged US-Israeli plot, amid the state's crackdown on Kurdish opposition groups. The names of those detained and the places of arrest were not given.",
+  "sources": [
+   {
+    "title": "Rudaw: Iran arrests 33, seizes 253 firearms in Kurdish province: Intelligence Ministry",
+    "url": "https://www.rudaw.net/english/categories/iran/1080287"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-22",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Bane (Baneh)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.997,
+  "lon": 45.885,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 22 November that Branch 1 of the Bane Revolutionary Court sentenced civil activist and former political prisoner Hoshyar Shabani to 8 years and 10 months in prison after more than six months of detention, citing among the grounds his wearing of Kurdish clothes on social media, Kurdish stickers and support for Kurdish songs and the 'No to Executions' campaign. The date of the verdict was not given.",
+  "sources": [
+   {
+    "title": "Kurdpa: Baneh; Hoshyar Shabani, civil activist and former political prisoner, sentenced to 8 years and 10 months",
+    "url": "https://kurdpa.net/news/2026-11-22-61673"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-09-26",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Bane (Baneh)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.997,
+  "lon": 45.885,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 23 November that the Bane Revolutionary Court sentenced Hemin Khorshidi, 30, a young Kurdish man from Bane, to 2 years and 3 months in prison for 'assembly and collusion against national security' and 'propaganda against the state'; the verdict was served on him on 26 September 2026. He had been held for nine days after his arrest at a café in November 2025.",
+  "sources": [
+   {
+    "title": "Kurdpa: Baneh: Hemin Khorshidi, a young Kurdish man, sentenced to 2 years and 3 months of discretionary imprisonment",
+    "url": "https://kurdpa.net/en/news/2026-11-23-61681"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-22",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Dêwilan (Dehgolan)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.28,
+  "lon": 47.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa and KHRN reported that a Dêwilan criminal court sentenced Kurdish karate coach Yadollah Mataei (Motaei) to 39 months and two days in prison for 'propaganda against the state' and 'inciting people during wartime', notifying him of the verdict in Qurwe (Qorveh) Prison on 22 November. KHRN said he was arrested violently on 6 October while riding a motorcycle with his eight-year-old child, who was left alone in the street, and was denied a lawyer.",
+  "sources": [
+   {
+    "title": "Kurdpa: Dehgolan; Yadollah Mataei, karate coach, sentenced to 39 months and two days in prison",
+    "url": "https://kurdpa.net/en/news/2026-11-27-61710"
+   },
+   {
+    "title": "KHRN: Kurdish karate coach sentenced to over three years in prison",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/11/23/kurdish-karate-coach-sentenced-to-over-three-years-in-prison"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-18",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Dezful",
+  "governorate": "Khuzestan",
+  "country": "Iran",
+  "lat": 32.38,
+  "lon": 48.4,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa and KHRN reported that the security office of his university in Dezful handed Sobhan Amri, a Kurdish student from Sarab-Bagh in Awdenan (Abdanan) county, to security forces on 18 November; he was arrested without a warrant and taken to an undisclosed location amid the crackdown on the Awdenan protests.",
+  "sources": [
+   {
+    "title": "Kurdpa: Dezful: one week of detention and no information on the fate of Sobhan Amri",
+    "url": "https://kurdpa.net/en/news/2026-11-24-61684"
+   },
+   {
+    "title": "KHRN: Seven Kurdish citizens arrested in Ilam, Khuzestan provinces",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/11/25/seven-kurdish-citizens-arrested-in-ilam-khuzestan-provinces"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-26",
+  "actor": "Iran",
+  "type": "custody death",
+  "place": "Îlam Central Prison, Îlam (Ilam)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.64,
+  "lon": 46.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 26 November that Meysam Nazari, a nurse at Awdenan (Abdanan) hospital, and student Sobhan Amri, arrested on 18 and 19 November, were moved to Îlam Central Prison after a week of interrogation by the Intelligence Department and held in an extremely cold quarantine cell without blankets, without access to a lawyer or family. No one was reported killed.",
+  "sources": [
+   {
+    "title": "Kurdpa: Ilam Prison: Meysam Nazari, nurse, and Sobhan Amri, student, transferred to cold quarantine after one week of interrogation",
+    "url": "https://kurdpa.net/en/news/2026-11-26-61704"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-10-20",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Lumar (Lomar), Sîrwan (Sirvan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.57,
+  "lon": 46.82,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 28 November that IRGC Intelligence forces violently arrested Ahmad Najafnia, 35, from Eslamiyeh (Shayun) village, at the rice mill where he worked in Lumar on 20 October, beating him, without a warrant. After more than a week of interrogation he was moved to Îlam Central Prison, where he is held without a lawyer, family visits or bail; the reasons for his arrest are not known.",
+  "sources": [
+   {
+    "title": "Kurdpa: Ilam Prison: continued arbitrary detention of Ahmad Najafnia, young Kurdish man from Lumar, after 40 days",
+    "url": "https://kurdpa.net/en/news/2026-11-28-61720"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-15",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Şîrwan (Shirvan)",
+  "governorate": "North Khorasan",
+  "country": "Iran",
+  "lat": 37.4,
+  "lon": 57.93,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 28 November that in mid-November the Şîrwan Revolutionary Court sentenced Danial Niazi, a 19-year-old Kurd held for more than 10 months over the January 2026 protests, to 8 years, 1 month and 1 day in prison, 74 lashes and a fine; he also faces a separate 'moharebeh' case and, according to the source, was severely tortured early in his detention. The exact date of the verdict was not given.",
+  "sources": [
+   {
+    "title": "Kurdpa: Shirvan Prison; Danial Niazi, January protests detainee, sentenced to 8 years in prison, 74 lashes",
+    "url": "https://kurdpa.net/en/news/2026-11-28-61716"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-25",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Awdenan (Abdanan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 32.99,
+  "lon": 47.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 1,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that Intelligence Ministry forces raided the homes of Houman Darabi, 37, and Hamidreza Sadati in Awdenan on 25 November and arrested them without warrants, and arrested Mehdi Nourmohammadi, beating him severely; Hengaw said he was seized on Electricity Department Street on the evening of 25 November, while Kurdpa said he was taken in a raid on his home on 26 November. All were taken to undisclosed locations over the bus-crash protests.",
+  "sources": [
+   {
+    "title": "Hengaw: Security forces arrest two more Kurdish residents in Abdanan",
+    "url": "https://hengaw.org/en/content/news-detention-2026-11-25-18299"
+   },
+   {
+    "title": "Hengaw: Security forces violently arrest Mehdi Nourmohammadi in Abdanan",
+    "url": "https://hengaw.org/en/content/news-detention-2026-11-26-18308"
+   },
+   {
+    "title": "Kurdpa: Abdanan: with the arrest of Mehdi Nourmohammadi, the number of detainees reaches 21",
+    "url": "https://kurdpa.net/en/news/2026-11-27-61707"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-25",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Mahpareh Prison, Dereşar (Darreh Shahr)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.14,
+  "lon": 47.38,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that on 25 November officials at Mahpareh Prison in Dereşar revoked the one-night-a-week arrangement under which Yaqoub Mohammadi, a dismissed Kurdish teacher and cultural figure from Awdenan (Abdanan), was serving a protest-related sentence, and took him into full custody after IRGC intervention citing what officials called the 'special circumstances in Abdanan'.",
+  "sources": [
+   {
+    "title": "Hengaw: Former teacher Yaqoub Mohammadi taken into custody to serve remainder of prison sentence in Abdanan",
+    "url": "https://hengaw.org/en/content/news-detention-2026-11-27-18314"
+   },
+   {
+    "title": "Kurdpa: Mahpareh Prison; Yaghoub Mohammadi's sentence converted to full-time imprisonment",
+    "url": "https://kurdpa.net/en/news/2026-11-27-61713"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-28",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Awdenan (Abdanan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 32.99,
+  "lon": 47.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that Iranian security forces raided the home of Iraj Heydari in Awdenan on 28 November and arrested him and his son (named Matin by Hengaw and Ramtin by Kurdpa) without a warrant, days after his release on bail following his first arrest at the 17 November protest; Hengaw said he was taken to Îlam Central Prison and his son's whereabouts are not known. Kurdpa put the number detained in the city at 22.",
+  "sources": [
+   {
+    "title": "Hengaw: Security forces rearrest Iraj Heydari, detain his son Matin in Abdanan",
+    "url": "https://hengaw.org/en/content/news-general-2026-11-28-18318"
+   },
+   {
+    "title": "Kurdpa: Abdanan; rearrest of Iraj Heidari along with his son Ramtin Heidari",
+    "url": "https://kurdpa.net/en/news/2026-11-28-61718"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-24",
+  "actor": "Iran",
+  "type": "drone",
+  "place": "Azadi camp, Koye (Koya)",
+  "governorate": "Erbil",
+  "country": "Iraq",
+  "lat": 36.08,
+  "lon": 44.63,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": true,
+  "impact": null,
+  "summary": "Rudaw reported that Iranian attack drones struck near the KDPI's Azadi camp in Koye on the night of 24 November, one of three drone attacks on two KDPI camps it described as civilian; The New Region, citing the KDPI, said each camp was hit by one Hadid-110 drone, while Shafaq News reported a missile followed minutes later by a drone. No one was reported hurt; The New Region, Shafaq and Mezopotamya Agency did not name the attacker.",
+  "sources": [
+   {
+    "title": "Rudaw: Iran launches fresh drone strikes on opposition group in Kurdistan Region",
+    "url": "https://www.rudaw.net/english/categories/iran/1080310"
+   },
+   {
+    "title": "The New Region: Drone strikes target Iranian Kurdish groups in Erbil",
+    "url": "https://thenewregion.com/posts/7207"
+   },
+   {
+    "title": "Shafaq News: Missiles hit two Iranian Kurdish camps",
+    "url": "https://shafaq.com/en/Kurdistan/Missiles-hit-two-Iranian-Kurdish-camps"
+   },
+   {
+    "title": "Shafaq News: Drone hits Azadi camp minutes after missile strike",
+    "url": "https://shafaq.com/en/Kurdistan/Drone-hits-Azadi-camp-minutes-after-missile-strike"
+   },
+   {
+    "title": "Mezopotamya Agency: Hewlêr ve Koye'deki kamplara saldırı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330211"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-24",
+  "actor": "Iran",
+  "type": "drone",
+  "place": "Cêjnîkan (Jazhnikan) camp, Behirke (Bahirka), Hewlêr (Erbil)",
+  "governorate": "Erbil",
+  "country": "Iraq",
+  "lat": 36.3,
+  "lon": 44.03,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": true,
+  "impact": null,
+  "summary": "Rudaw and The New Region reported that a drone struck the KDPI's Cêjnîkan camp near Behirke, north of Hewlêr, which houses party members and their families, on the night of 24 November, at the same time as the strike on Azadi camp in Koye; Shafaq News, citing KDPI official Karim Parweizi, said a missile hit the camp, causing property damage and no injuries. Rudaw attributed the strikes to Iran; the other outlets did not name the attacker.",
+  "sources": [
+   {
+    "title": "Rudaw: Iran launches fresh drone strikes on opposition group in Kurdistan Region",
+    "url": "https://www.rudaw.net/english/categories/iran/1080310"
+   },
+   {
+    "title": "The New Region: Drone strikes target Iranian Kurdish groups in Erbil",
+    "url": "https://thenewregion.com/posts/7207"
+   },
+   {
+    "title": "Shafaq News: Missiles hit two Iranian Kurdish camps",
+    "url": "https://shafaq.com/en/Kurdistan/Missiles-hit-two-Iranian-Kurdish-camps"
+   },
+   {
+    "title": "Mezopotamya Agency: Hewlêr ve Koye'deki kamplara saldırı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330211"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-24",
+  "actor": "Iran",
+  "type": "drone",
+  "place": "Pêncewîn (Penjwen) border area",
+  "governorate": "Sulaymaniyah",
+  "country": "Iraq",
+  "lat": 35.62,
+  "lon": 45.94,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "ANF and Rudaw, citing the PJAK's armed wing YRK, reported that Iranian state forces struck YRK positions in the Pêncewîn border area with four drones within an hour from 9 pm on 24 November, one hitting a building the group had already evacuated; no casualties or damage were reported.",
+  "sources": [
+   {
+    "title": "ANF: YRK reports Iranian airstrikes in Pêncewîn region",
+    "url": "https://english.anf-news.com/kurdistan/yrk-reports-iranian-airstrikes-in-pencewin-region-88344"
+   },
+   {
+    "title": "Rudaw: Iran launches fresh drone strikes on opposition group in Kurdistan Region",
+    "url": "https://www.rudaw.net/english/categories/iran/1080310"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-26",
+  "actor": "Iran",
+  "type": "drone",
+  "place": "Near Boyn village, Helebce (Halabja)",
+  "governorate": "Halabja",
+  "country": "Iraq",
+  "lat": 35.13,
+  "lon": 46.06,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "Rudaw, citing three local residents and a security source, reported that at least five Iranian drones struck PJAK positions near Boyn village, southeast of Helebce overlooking the Sîrwan river, and in the Pêncewîn (Penjwen) area from about 6 am on 26 November, causing material damage but no casualties; IRGC-linked and PJAK-linked channels claimed 25 strikes, which Rudaw could not verify.",
+  "sources": [
+   {
+    "title": "Rudaw: Iran strikes PJAK positions in Kurdistan Region amid escalating border clashes",
+    "url": "https://www.rudaw.net/english/categories/iran/1080329"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-25",
+  "actor": "Other",
+  "type": "arrest",
+  "place": "Soran",
+  "governorate": "Erbil",
+  "country": "Iraq",
+  "lat": 36.65,
+  "lon": 44.54,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported that KDP security forces in Soran detained journalist Ebdo Rostayî, a reporter for the VAR media organisation, and two other residents on 25 November, reportedly for asking people about Baghdad's decisions on the Kurdistan Region; VAR said he was abducted while working.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Soran'da bir gazeteci ve 2 kişi gözaltına alındı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330317"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-25",
+  "actor": "Other",
+  "type": "mob attack",
+  "place": "Mişêrfê neighbourhood and Salihiyê junction, Hesekê (Al-Hasakah)",
+  "governorate": "Hasakah",
+  "country": "Syria",
+  "lat": 36.5,
+  "lon": 40.75,
+  "precision": "approximate",
+  "killed": 3,
+  "injured": 5,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency and Rudaw reported that Islamic State (ISIS) members attacked the Internal Security Forces centre in Hesekê's Mişêrfê neighbourhood with three explosive-laden motorcycles and gunfire on 25 November, killing two security personnel and injuring five. Mezopotamya Agency, citing Hawar, reported that unidentified attackers in a car fired on a security patrol at the Salihiyê junction on 26 November, killing a civilian, Telal Mihemed.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Hesekê'de İç Güvenlik Merkezi'ne saldırı: 2 kişi yaşamını yitirdi",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330320"
+   },
+   {
+    "title": "Mezopotamya Agency: Hesekê'de İç Güvenlik devriyesine saldırı: 1 kişi yaşamını yitirdi",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330434"
+   },
+   {
+    "title": "Rudaw: Islamic State attack kills two security personnel, injures five in Hasaka",
+    "url": "https://www.rudaw.net/english/categories/syria/1080323"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-26",
+  "actor": "Turkey",
+  "type": "raid",
+  "place": "Ziring village, Gimgim (Varto)",
+  "governorate": "Muş",
+  "country": "Turkey",
+  "lat": 39.17,
+  "lon": 41.45,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported that Turkish police raided homes in Ziring village of Gimgim on the morning of 26 November and detained Cezmi Karataş and his son Nesim Karataş; the same day a court jailed Cezmi Karataş and released his son under judicial control. The reason for the detentions was not given.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Gimgim'da 2 kişi gözaltına alındı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330387"
+   },
+   {
+    "title": "Mezopotamya Agency: Gimgim'da 1 kişi tutuklandı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/330438"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-27",
+  "actor": "Other",
+  "type": "arrest",
+  "place": "Hanover",
+  "governorate": "Lower Saxony",
+  "country": "Germany",
+  "lat": 52.37,
+  "lon": 9.73,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "ANF reported that German police raided a Kurdish cultural festival for 27 November in Hanover as it ended that evening, blocking the exits and holding hundreds of people, who journalist Deniz Babir said were detained, inside the hall for hours; police refused to recognise Babir as a journalist. No reason for the operation was given.",
+  "sources": [
+   {
+    "title": "ANF: Police detain hundreds at Kurdish cultural festival in Hanover",
+    "url": "https://english.anf-news.com/news/police-detain-hundreds-at-kurdish-cultural-festival-in-hanover-88395"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-11-28",
+  "actor": "Turkey",
+  "type": "custody death",
+  "place": "Amed Women's Closed Prison, Amed (Diyarbakır)",
+  "governorate": "Diyarbakır",
+  "country": "Turkey",
+  "lat": 37.93,
+  "lon": 40.2,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "ANF reported on 28 November that Şefika Kandar, a 66-year-old Peace Mother held in Amed Women's Closed Prison despite heart disease and Alzheimer's, was kept in double handcuffs during hospital transfers after breaking her arm in prison, was left waiting in a cold area after surgery and has been denied a follow-up visit. The dates of these events were not given.",
+  "sources": [
+   {
+    "title": "ANF Türkçe: Kolu kırılan hasta tutsak Şefika Kandar'a çift kelepçe işkencesi",
+    "url": "https://anfturkce.com/guncel/kolu-kirilan-hasta-tutsak-Sefika-kandar-a-cift-kelepce-iskencesi-235938"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "date": "2026-11-22",
+  "actor": "Other",
+  "category": "deforestation",
+  "place": "Şêre, Nermelas and Larede villages, Germik, Pêncewîn (Penjwen)",
+  "governorate": "Sulaymaniyah",
+  "country": "Iraq",
+  "lat": 35.66,
+  "lon": 45.9,
+  "precision": "approximate",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "Rojnews reported on 22 November that unidentified people are systematically felling old trees with chainsaws in the remote forests of the Çemî Şilêr valley around Şêre, Nermelas and Larede villages in the Germik subdistrict of Pêncewîn to make charcoal, with more than 70 charcoal kilns built there. When the felling began was not stated.",
+  "sources": [
+   {
+    "title": "Rojnews: ڕۆژنیوز بەڵگە لەسەر تێکدانی دارستانەکانی پێنجوێن بۆ درووستکردنی خەڵوز بڵاودەکاتەوە",
+    "url": "https://rojnews.news/?p=746931"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "date": "2026-11-28",
+  "actor": "Iraq",
+  "category": "agriculture",
+  "place": "Topzawa area near the North Oil Company, Kerkûk (Kirkuk)",
+  "governorate": "Kirkuk",
+  "country": "Iraq",
+  "lat": 35.47,
+  "lon": 44.33,
+  "precision": "approximate",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "Kurdistan24 reported on 28 November that Iraqi army units dug trenches and used bulldozers to close most roads and tracks around the North Oil Company in Kerkûk, cutting Kurdish farmers off from their fields and covering farmland with spoil; one Topzawa-area farmer said a three-metre trench damaged about 10 dunams of his land. The total damage has not been established.",
+  "sources": [
+   {
+    "title": "Kurdistan24: Iraqi Army Blocks Kurdish Farmers' Access to Land in Kirkuk",
+    "url": "https://www.kurdistan24.net/en/story/956142/iraqi-army-blocks-kurdish-farmers-access-to-land-in-kirkuk"
+   }
+  ]
+ }
+]
