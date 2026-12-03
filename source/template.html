@@ -180,6 +180,47 @@ p.sec{font-size:12.5px;color:var(--muted);margin:0}
 [dir="rtl"] .ybar{flex-direction:row}
 .yrow[aria-pressed="true"]{background:rgba(215,255,61,.12)}
 .yrow[aria-pressed="true"] b,.yrow[aria-pressed="true"] .n{color:var(--accent)}
+/* floating key: who attacked (colour) and what happened (groups that open into kinds) */
+.lg{position:absolute;z-index:895;top:calc(72px + env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));width:300px;max-height:calc(100% - 200px);display:flex;flex-direction:column;border-radius:20px;background:var(--panel-solid);border:1px solid var(--line);box-shadow:0 12px 36px rgba(0,0,0,.5);overflow:hidden}
+.lg.closed{width:auto;max-height:none;background:var(--panel);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border-radius:999px}
+.lg.away{display:none}
+.lgpill{display:none;align-items:center;gap:9px;border:0;background:none;color:var(--ink);padding:10px 16px 10px 12px;font:700 14px/1 var(--display)}
+.lg.closed .lgpill{display:flex}
+.lg.closed .lgbox{display:none}
+.lgpill .dots{display:flex}
+.lgpill .dots i{width:14px;height:14px;border-radius:50%;background:#141414;border:3px solid var(--c);box-shadow:0 0 0 1px #fff;margin-inline-end:-4px}
+.lgbox{display:flex;flex-direction:column;min-height:0}
+.lghead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 14px 6px 18px}
+.lghead h2{margin:0;font:700 18px/1.2 var(--display)}
+.lghead .shx{width:34px;height:34px}
+.lgbody{overflow-y:auto;padding:4px 14px 14px 18px;display:flex;flex-direction:column;gap:14px}
+.lgsec h3{margin:0 0 8px;font:600 12px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+[dir="rtl"] .lgsec h3{letter-spacing:0;text-transform:none;font-size:13px}
+.lgwho{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px}
+.lgwho div{display:flex;align-items:center;gap:7px;font-size:13px;line-height:1.25;min-width:0}
+.lgwho .mpin{width:20px;height:20px;border-width:3px}
+.lgwho .flag,.lgwho .flags .flag{width:16px;height:11px}
+.lgwho .hi{width:16px;height:16px;color:var(--eco)}
+.lggrp{border-top:1px solid var(--line)}
+.lggrp:first-of-type{border-top:0}
+.lggrp summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:28px 1fr auto 14px;align-items:center;gap:10px;padding:9px 0;font-size:14.5px;font-weight:600}
+.lggrp summary::-webkit-details-marker{display:none}
+.lggrp summary::after{content:"";width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translateY(-2px);transition:transform .15s;justify-self:center}
+.lggrp[open] summary::after{transform:rotate(-135deg)}
+.lggrp summary .n{font-size:12px;color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+.lggrp .kicon{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#2a2d2b}
+.lggrp .kicon.eco{background:var(--eco)}
+.lggrp .kicon svg{width:15px;height:15px}
+.lgsub{display:flex;flex-direction:column;gap:7px;padding:0 0 10px 38px}
+[dir="rtl"] .lgsub{padding:0 38px 10px 0}
+.lgsub div{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--ink)}
+.lgsub svg{width:16px;height:16px;flex:none}
+.lgnote{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:760px){
+  .lg{top:auto;left:0;right:0;bottom:0;width:auto;max-height:62%;border-radius:24px 24px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+  .lg.closed{top:calc(68px + env(safe-area-inset-top,0px));bottom:auto;left:auto;right:max(12px,env(safe-area-inset-right,0px));border-radius:999px;border-bottom:1px solid var(--line);padding-bottom:0}
+  body.lg-open .latest{display:none}
+}
 /* filters */
 .fsum{padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);margin-bottom:22px}
 .fsum .stats{gap:10px}
@@ -366,6 +407,13 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
 
   <button class="langbtn glass" id="langBtn" aria-haspopup="dialog"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 21 5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 0 1 6-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25V3m3.334 2.364C11.176 10.658 7.69 15.08 3 17.502m9.334-12.138c.896.061 1.785.147 2.666.257m-4.589 8.495a18.023 18.023 0 0 1-3.827-5.802"/></svg><span id="langCur"></span></button>
 
+  <aside class="lg closed" id="lg" aria-label="Key">
+    <button class="lgpill" id="lgPill" type="button" aria-expanded="false"><span class="dots" aria-hidden="true"><i style="--c:var(--turkey)"></i><i style="--c:var(--iran)"></i><i style="--c:var(--eco)"></i></span><span data-t="lgTitle"></span></button>
+    <div class="lgbox" id="lgBox">
+      <header class="lghead"><h2 data-t="lgTitle"></h2><button class="shx" id="lgX" type="button" data-tl="lgHide"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6l12 12"/></svg></button></header>
+      <div class="lgbody" id="lgBody"></div>
+    </div>
+  </aside>
   <section class="sheet glass" id="sheet" hidden aria-labelledby="shT">
     <header class="sh" id="shH"><span class="grab" aria-hidden="true"></span><button class="shx" id="shX" data-tl="close"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6l12 12"/></svg></button><h2 id="shT"></h2></header>
     <div class="pane" id="pK" hidden><div id="keyBody"></div></div>
@@ -410,7 +458,6 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
 
   <button class="menubtn glass" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menu" data-tl="menu"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg></button>
   <nav class="menu glass" id="menu" hidden>
-    <button class="mi key" data-tab="K" aria-pressed="false"><span class="g" id="keyIcons" aria-hidden="true"></span><span data-t="keyAsk"></span></button>
     <button class="mi" data-tab="R" aria-pressed="false"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/></svg><span data-t="searchList"></span></button>
     <button class="mi" data-tab="F" aria-pressed="false"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/></svg><span data-t="tabFilters"></span></button>
     <button class="mi" id="aboutBtn" aria-haspopup="dialog"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"/></svg><span data-t="tabAbout"></span></button>
@@ -712,6 +759,10 @@ Object.assign(STR.ku, {aO:"Êrîşkarên din", k_rights:"Îdam, êrîş, girtin,
 Object.assign(STR.ckb, {aO:"هێرشبەرانی تر", k_rights:"لەسێدارەدان، پەلامار، دەستگیرکردن، زیندان", ty_arrest:"دەستگیرکردن", ty_killing:"کوشتن", unconf:"پشتڕاست نەکراوەتەوە", k_mob:"هێرشی کۆمەڵ و گرووپی چەکدار", ty_execution:"لەسێدارەدان", "ty_custody death":"مردن یان ئەشکەنجە لە زینداندا", ty_raid:"پەلاماری توندوتیژ بۆ ماڵ", "ty_mob attack":"هێرشی خەڵک یان گرووپی چەکدار", "ty_property attack":"هێرش بۆ سەر گۆڕ یان موڵک"});
 Object.assign(STR.tr, {aO:"Diğer saldırganlar", k_rights:"İdam, baskın, gözaltı, cezaevi", ty_arrest:"Gözaltı ve tutuklama", ty_killing:"Öldürme", unconf:"Doğrulanmadı", k_mob:"Linç ve silahlı gruplar", ty_execution:"İdam", "ty_custody death":"Cezaevinde ölüm veya şiddet", ty_raid:"Şiddetli ev baskını", "ty_mob attack":"Linç veya silahlı grup saldırısı", "ty_property attack":"Mezara veya mülke saldırı"});
 Object.assign(STR.en, {aO:"Other attackers", k_rights:"Executions, raids, arrests, prison", ty_arrest:"Arrest or detention", ty_killing:"Killing", unconf:"Not confirmed", k_mob:"Mobs and armed groups", ty_execution:"Execution", "ty_custody death":"Death or abuse in custody", ty_raid:"Violent raid", "ty_mob attack":"Mob or armed group attack", "ty_property attack":"Attack on graves or property"});
+Object.assign(STR.ku, {lgTitle:"Nîşan", lgHide:"Nîşanan veşêre", lgWhat:"Çi qewimî", lg_air:"Êrîşên ji asîman", introKey:"Qutiya nîşanan li ser nexşeyê dibêje reng û wêne çi ne; li komekê bitikîne da ku hûrgilî bibînî.", wKey3:"Qutiya nîşanan li ser nexşeyê dibêje reng û wêne çi ne. Heke te ew girtibe, li «Nîşan» bitikîne."});
+Object.assign(STR.ckb, {lgTitle:"هێماکان", lgHide:"هێماکان بشارەوە", lgWhat:"چی ڕوویدا", lg_air:"هێرشی ئاسمانی", introKey:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین؛ لە گرووپێک بدە بۆ بینینی وردەکاری.", wKey3:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین. ئەگەر داتخستبێت، لە «هێماکان» بدە."});
+Object.assign(STR.tr, {lgTitle:"Semboller", lgHide:"Sembolleri gizle", lgWhat:"Ne oldu", lg_air:"Hava saldırıları", introKey:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir; ayrıntı için bir gruba dokun.", wKey3:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir. Kapattıysan «Semboller»e dokun."});
+Object.assign(STR.en, {lgTitle:"Key", lgHide:"Hide the key", lgWhat:"What happened", lg_air:"Air attacks", introKey:"The key on the map shows what the colours and icons mean; tap a group to see each kind.", wKey3:"The key on the map shows what the colours and icons mean. If you closed it, tap “Key”."});
 Object.assign(STR.en, {introBack:"The map is updated every week."});
 Object.assign(STR.en, {moreOpts:"More options", nFilters:"{n} filters on", welcomeBack:"Welcome back", introNew:"{n} new records since your last visit"});
 Object.assign(STR.ckb, {langH:"زمان", latest:"دوایین هێرش"});
@@ -768,6 +819,7 @@ function applyStatic() {
   document.documentElement.dir = LANG === "ckb" ? "rtl" : "ltr";
   const play = document.getElementById("play"); play.textContent = timer ? "■" : "▶"; play.setAttribute("aria-label", T(timer ? "stop" : "play"));
   if (typeof renderChips === "function") renderChips();
+  if (typeof renderLgFloat === "function") renderLgFloat();
   if (document.querySelector(".intro.short")) document.getElementById("introH").textContent = T("welcomeBack");
 }
 
@@ -1198,11 +1250,42 @@ document.getElementById("paneY").addEventListener("click", e => {
   showPane(null); render();
 });
 
+
+/* floating key: open after the welcome (first visit), remembered after that, hidden behind a sheet on phones */
+const LGROUPS = [["air", ["drone", "airstrike", "missile"], "lg_air"], ["ground", ["artillery", "ground assault", "campaign"], "k_ground"], ["border", ["border shooting"], "k_border"], ["mass", ["massacre", "chemical"], "k_mass"], ["rights", ["execution", "custody death", "raid", "arrest", "killing"], "k_rights"], ["mob", ["mob attack", "property attack"], "k_mob"], ["eco", null, "k_eco"]];
+const lgOpenGroups = new Set(["air"]);
+function renderLgFloat() {
+  const who = ["Turkey", "Iran", "Syria", "Iraq", "USIL", "Other"].filter(l => DATA.some(d => d.layer === l));
+  const grp = LGROUPS.map(([k, subs, label]) => {
+    const list = (k === "eco" ? Object.keys(CATS) : subs).filter(t => DATA.some(d => (k === "eco" ? d.layer === "Eco" && d.category === t : d.layer !== "Eco" && d.type === t)));
+    if (!list.length) return "";
+    const n = DATA.filter(d => k === "eco" ? d.layer === "Eco" : list.includes(d.type) && d.layer !== "Eco").length;
+    const e = k === "eco";
+    return `<details class="lggrp" data-g="${k}" ${lgOpenGroups.has(k) ? "open" : ""}><summary><span class="kicon${e ? " eco" : ""}">${ico(list[0], e ? "#141414" : "#fff", 15)}</span><span>${T(label)}</span><span class="n">${fmt(n)}</span></summary>
+      <div class="lgsub">${list.map(t => `<div>${ico(t, "currentColor", 16)}<span>${T((e ? "c_" : "ty_") + t)}</span></div>`).join("")}</div></details>`;
+  }).join("");
+  document.getElementById("lgBody").innerHTML =
+    `<div class="lgsec"><h3>${T("byState")}</h3><div class="lgwho">${who.map(l => `<div><span class="mpin" style="--c:var(${ACTORS[l].v})"></span>${flagOf(l)}<span>${esc(ACTORS[l].label)}</span></div>`).join("")}<div><span class="mpin eco" style="--c:var(--other);border-color:#fff"></span>${hi("fire")}<span>${T("aE")}</span></div></div></div>` +
+    `<div class="lgsec"><h3>${T("lgWhat")}</h3>${grp}</div>` +
+    `<div class="lgnote"><span>${T("keyBadge")}</span><span>${T("histNote")}</span></div>`;
+  document.querySelectorAll(".lggrp").forEach(d => d.addEventListener("toggle", () => { d.open ? lgOpenGroups.add(d.dataset.g) : lgOpenGroups.delete(d.dataset.g); }));
+}
+function setLg(open, save) {
+  const lg = document.getElementById("lg");
+  lg.classList.toggle("closed", !open);
+  document.getElementById("lgPill").setAttribute("aria-expanded", open);
+  document.body.classList.toggle("lg-open", open && !lg.classList.contains("away"));
+  if (save) { try { localStorage.setItem("ksm-lg", open ? "open" : "closed"); } catch (e) {} }
+}
+document.getElementById("lgPill").onclick = () => { if (phone() && state.tab) showPane(null); setLg(true, true); };
+document.getElementById("lgX").onclick = () => setLg(false, true);
+const lgPref = () => { try { return localStorage.getItem("ksm-lg"); } catch (e) { return null; } };
 function showPane(p) {
   state.tab = p;
   [["K", "pK"], ["R", "paneR"], ["F", "pF"], ["D", "paneD"], ["L", "paneLang"], ["Y", "paneY"]].forEach(([k, id]) => document.getElementById(id).hidden = p !== k);
   document.querySelectorAll("[data-tab]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tab === (p === "D" ? lastTab : p)));
   sheet.hidden = !p;
+  { const lg = document.getElementById("lg"); lg.classList.toggle("away", !!p && phone()); document.body.classList.toggle("lg-open", !lg.classList.contains("closed") && !lg.classList.contains("away")); }
   { const l = document.getElementById("latest"); if (l.dataset.id) l.hidden = !!p; }
   sheet.classList.toggle("tall", p === "R" || p === "F" || p === "D");
   sheet.classList.toggle("d", p === "D");
@@ -1223,7 +1306,6 @@ function flyVis(ll, z, fly) {
   const c = map.unproject(map.project(ll, z).add(off), z);
   fly ? map.flyTo(c, z, {duration:.6}) : map.setView(c, z, {animate:true});
 }
-function renderKeyIcons() { document.getElementById("keyIcons").innerHTML = ["drone", "airstrike", "forest fire"].map(s => ico(s, "#0a0a0a", 17)).join(""); }
 function renderKinds() {
   document.getElementById("kinds").innerHTML = `<button class="chip" data-kind="" aria-pressed="${!state.kind}">${T("all")}</button>` +
     KINDS.filter(([k]) => DATA.some(d => kindGroup(d) === k)).map(([k]) => `<button class="chip" data-kind="${k}" aria-pressed="${state.kind === k}">${ico(KIND_ICON[k], state.kind === k ? "#0a0a0a" : css("--ink"), 15)}${T("k_" + k)}</button>`).join("");
@@ -1392,10 +1474,9 @@ document.getElementById("play").onclick = () => {
 if (phone()) map.setView([36.7, 42.6], 6.0);
 
 new ResizeObserver(() => map.invalidateSize({pan:false})).observe(document.getElementById("map"));
-function boot() { renderKeyIcons(); applyStatic(); showPane(null); drawBase(); renderKey(); renderLegend(); buildMarkers(); render(); syncLabels(); }
+function boot() { applyStatic(); showPane(null); drawBase(); renderKey(); renderLegend(); buildMarkers(); render(); syncLabels(); }
 boot();
 openFromHash();
-{ let s = null; try { s = localStorage.getItem("ksm-keyseen"); } catch (e) {} if (!s) document.getElementById("menuBtn").classList.add("nudge"); }
 /* a short welcome opens on every visit, so nobody lands on the map without knowing what it shows; a link to one record skips it */
 document.getElementById("aboutGo").onclick = () => dlg.close();
 const intro = document.getElementById("intro");
@@ -1411,7 +1492,8 @@ intro.addEventListener("click", e => { if (e.target === intro) intro.close(); })
     document.getElementById("introNew").textContent = n ? T("introNew").replace("{n}", n) : "";
   }
   try { localStorage.setItem("ksm-seen", newest); } catch (e) {} }
-if (!location.hash.startsWith("#r-")) intro.showModal();
+intro.addEventListener("close", () => setLg(lgPref() !== "closed", false));
+if (!location.hash.startsWith("#r-")) intro.showModal(); else setLg(lgPref() !== "closed", false);
 const rethemed = () => { const s = state.sel; state.sel = null; drawBase(); renderKey(); renderLegend(); buildMarkers(); render(); if (s != null) select(s, false); if (nearCircle) nearCircle.setStyle({color:css("--accent"), fillColor:css("--accent")}); };
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", rethemed);
 document.getElementById("langBtn").onclick = () => { const o = state.tab === "L"; closeMenu(); if (state.sel != null) select(null); showPane(o ? null : "L"); };
