@@ -630,5 +630,152 @@
     "url": "https://rojnews.news/?p=751761"
    }
   ]
+ },
+ {
+  "record": "attack",
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "killed": 0,
+  "date": "2026-12-11",
+  "actor": "Turkey",
+  "type": "language ban",
+  "place": "Grand National Assembly, Enqere (Ankara)",
+  "governorate": "Ankara",
+  "country": "Turkey",
+  "lat": 39.9116,
+  "lon": 32.8513,
+  "precision": "exact",
+  "summary": "Mezopotamya Agency and other outlets reported that during the 2027 budget debate in the Turkish parliament on 11 December, the microphone of DEM Party MP for Wan (Van) Gülderen Varlı was switched off while she was speaking Kurdish. She was criticising the budget for ignoring the country's languages and heritage, citing Ehmedê Xanî's Kurdish dictionary Nûbihara Biçûkan and the journal Hawar. Afterwards she said policies that for a hundred years tried to erase this people's language and memory 'have not brought peace to this country' and that 'the mother tongue is a person's skin'. The sources do not name the presiding deputy speaker.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Kürtçe konuşması engellenen Gülderen Varlı: Bu politika huzur getirmedi",
+    "url": "https://mezopotamyaajansi35.com/GENCLIK/content/view/331732"
+   },
+   {
+    "title": "Nûmedya24: Meclis'te Kürtçe konuştu, mikrofonu kapatıldı",
+    "url": "https://www.numedya24.tv/meclis-te-kurtce-konustu-mikrofonu-kapatildi/"
+   },
+   {
+    "title": "Habere Güven: Meclis'te Kürtçe konuşan Gülderen Varlı'nın mikrofonu kapatıldı",
+    "url": "https://www.habereguven.com/mecliste-kurtce-konusan-gulderen-varlinin-mikrofonu-kapatildi-ana-dil-insanin-derisidir"
+   },
+   {
+    "title": "Güneydoğu Ekspres: Kürtçe konuşması engellenen Varlı: Bu politika huzur getirmedi",
+    "url": "https://www.guneydoguekspres.com/kurtce-konusmasi-engellenen-varli-bu-politika-huzur-getirmedi"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "killed": 0,
+  "date": "2026-12-11",
+  "actor": "Turkey",
+  "type": "censorship",
+  "place": "Criminal Judgeship of Peace, Qers (Kars)",
+  "governorate": "Kars",
+  "country": "Turkey",
+  "lat": 40.6013,
+  "lon": 43.0975,
+  "precision": "approximate",
+  "summary": "Mezopotamya Agency, Bianet, Evrensel and the Stockholm Center for Freedom reported that on 11 December the Turkish state again blocked access in Turkey to the X accounts of Mezopotamya Agency's Turkish service and the Kurdish-language agency Ajansa Welat. The order (no. 2026/4477) came from the Kars Criminal Judgeship of Peace at the request of the Cyber Security Presidency after a tip-off from the Kars Gendarmerie Command, citing 'national security and public order' under Article 8/A of Law 5651; no specific posts were named. It was the second block on Mezopotamya Agency's account in a week. Days earlier Instagram had also closed Ajansa Welat's account, citing its 'community standards'. The pin marks the court; the block applies across Turkey.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: İhbar yine Kars Jandarma Komutanlığı'ndan: MA ve Ajansa Welat'a erişim engeli",
+    "url": "https://mezopotamyaajansi35.com/GENCLIK/content/view/331697"
+   },
+   {
+    "title": "Mezopotamya Agency: DFG'den Özgür Basın'a yönelik sansüre tepki",
+    "url": "https://mezopotamyaajansi35.com/GENCLIK/content/view/331699"
+   },
+   {
+    "title": "Bianet: DFG'den MA ve Ajansa Welat'ın X hesaplarının engellenmesine tepki",
+    "url": "https://bianet.org/haber/dfgden-ma-ve-ajansa-welatin-x-hesaplarinin-engellenmesine-tepki-326277"
+   },
+   {
+    "title": "Evrensel: MA ve Ajansa Welat'a erişim engeli",
+    "url": "https://www.evrensel.net/haber/6013522/ma-ve-ajansa-welat-a-erisim-engeli"
+   },
+   {
+    "title": "Stockholm Center for Freedom: Turkey again blocks Kurdish-language news agency's X account",
+    "url": "https://stockholmcf.org/turkey-again-blocks-kurdish-language-news-agencys-x-account-press-group-says/"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "killed": 0,
+  "date": "2026-12-04",
+  "actor": "Turkey",
+  "type": "censorship",
+  "place": "Criminal Judgeship of Peace, Qers (Kars)",
+  "governorate": "Kars",
+  "country": "Turkey",
+  "lat": 40.6013,
+  "lon": 43.0975,
+  "precision": "approximate",
+  "summary": "The Dicle Fırat Journalists Association (DFG) reported that on 4 December the Kars Criminal Judgeship of Peace, acting on a tip-off from the Kars Gendarmerie Command, blocked access in Turkey to 23 X accounts, including those of Mezopotamya Agency, the newspaper Yeni Yaşam, Fırat News Agency (ANF) and Medya Haber TV (order 2026/4363, dated 3 December). DFG said it was Yeni Yaşam's tenth X block. The pin marks the court; the block applies across Turkey.",
+  "sources": [
+   {
+    "title": "DFG: MA ve Yeni Yaşam gazetesinin X hesabına erişim engeli",
+    "url": "https://www.diclefiratgazeteciler.org/haberler/ma-ve-yeni-yasam-gazetesinin-x-hesabina-erisim-engeli"
+   },
+   {
+    "title": "DFG daily violations table, 4 December 2026",
+    "url": "https://www.diclefiratgazeteciler.org/gunluk-ihlal-tablosu/2026-12-04"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "killed": 0,
+  "date": "2026-12-02",
+  "actor": "Other",
+  "type": "censorship",
+  "place": "Amed (Diyarbakır)",
+  "governorate": "Diyarbakır",
+  "country": "Turkey",
+  "lat": 37.9144,
+  "lon": 40.2306,
+  "precision": "approximate",
+  "summary": "The Dicle Fırat Journalists Association (DFG) reported that on 2 December Instagram (Meta) closed the Kurdish-language account 'jin_dijital_kurdi' of the women's news agency JINNEWS, citing alleged breaches of its community rules. The pin is approximate; the closure affects the account everywhere.",
+  "sources": [
+   {
+    "title": "DFG daily violations table, 2 December 2026",
+    "url": "https://www.diclefiratgazeteciler.org/gunluk-ihlal-tablosu/2026-12-02"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "killed": 0,
+  "date": "2026-12-04",
+  "actor": "Turkey",
+  "type": "censorship",
+  "place": "Êlih (Batman)",
+  "governorate": "Batman",
+  "country": "Turkey",
+  "lat": 37.8812,
+  "lon": 41.1351,
+  "precision": "approximate",
+  "summary": "The Dicle Fırat Journalists Association (DFG) reported that on 4 December journalist Metin Yoksu was summoned and gave a statement in Êlih (Batman) over his report on a child detained in Cizîr (Cizre) in March for wearing an Amedspor shirt printed with the word 'Kurdistan'.",
+  "sources": [
+   {
+    "title": "DFG daily violations table, 4 December 2026",
+    "url": "https://www.diclefiratgazeteciler.org/gunluk-ihlal-tablosu/2026-12-04"
+   }
+  ]
  }
 ]
