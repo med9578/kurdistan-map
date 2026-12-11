@@ -1,0 +1,634 @@
+[
+ {
+  "record": "attack",
+  "date": "2026-12-06",
+  "actor": "Iran",
+  "type": "custody death",
+  "place": "12 Farvardin police station, Sine (Sanandaj)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.31,
+  "lon": 47.0,
+  "precision": "approximate",
+  "killed": 1,
+  "injured": 1,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa, KHRN and ANF (citing Hana) reported that Ahoora Mahmoudi, a 27-year-old Kurd from Sine, died in Valiasr Hospital in Tehran after police of the 12 Farvardin police station in Sine beat him on 30 November, leaving him brain-dead. Police had raided a family gathering and detained his teenage sister; when Ahoora and his father, the Kurdish poet and journalist Mahmoud Mahmoudi, went to the station, officers insulted and beat both men. Kurdpa and ANF give his death as 6 December, KHRN as 7 December. State media called it a 'clash'; Iran's police and the Kurdistan province judiciary said five people were arrested over his death. He was buried in Sine on 8 December before a large crowd.",
+  "sources": [
+   {
+    "title": "Kurdpa: Sanandaj; details of the killing of Ahoora Mahmoudi in custody at the 12 Farvardin police station",
+    "url": "https://kurdpa.net/en/news/2026-12-08-61832"
+   },
+   {
+    "title": "KHRN: Kurdish young man dies in Tehran after police beating in Sanandaj",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/08/kurdish-young-man-dies-in-tehran-after-police-beating-in-sanandaj"
+   },
+   {
+    "title": "ANF: Kurdish young man dies following severe brutality by Iranian police in Sine",
+    "url": "https://english.anf-news.com/human-rights/kurdish-young-man-dies-following-severe-brutality-by-iranian-police-in-sine-88550"
+   },
+   {
+    "title": "ANF Kurmancî: Hêzên Îranê welatiyek Kurd bi êşkenceyê qetil kir",
+    "url": "https://kurmanci.anf-news.com/kurdistan/hezen-Irane-welatiyek-kurd-bi-eskenceye-qetil-kir-219356"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-05",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Sine (Sanandaj)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.31,
+  "lon": 47.0,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "KHRN and ANF reported that Branch 4 of the Kurdistan Province Court of Appeal sentenced Baran Saedi, a Kurdish women's rights activist and former political prisoner from Sine, to five years in prison for 'assembly and collusion'; her lawyers were told of the sentence on 5 December. The case arose from a 2025 International Women's Day event, and KHRN said Intelligence Ministry interrogators submitted footage of a memorial for her son, killed years ago in a clash with the Turkish army, and asked for the maximum penalty.",
+  "sources": [
+   {
+    "title": "KHRN: Kurdish activist sentenced to five years in prison in Sanandaj",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/07/kurdish-activist-sentenced-to-five-years-in-prison-in-sanandaj"
+   },
+   {
+    "title": "ANF Türkçe: Oğlunun anma töreni gerekçe gösterildi: Baran Saîdî'ye 5 yıl hapis",
+    "url": "https://anf-news.com/kurdIstan/oglunun-anma-toreni-gerekce-gosterildi-baran-saidi-ye-5-yil-hapis-236263"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-06",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Awdenan (Abdanan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 32.99,
+  "lon": 47.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported that security forces raided the home of Seyyed Mohammad Mousavianzadeh in Awdenan at dawn on 6 December without a warrant and arrested him in place of his two sons, Amirhossein and Amirreza, to force them to surrender. On 8 December he was moved to Îlam Central Prison, and Kurdpa said the judge and Intelligence Department would hold him until both sons turn themselves in. Kurdpa counts at least 34 people from Awdenan detained since the 17 November protests over a bus crash that killed 13 workers.",
+  "sources": [
+   {
+    "title": "Kurdpa: Abdanan; with the arrest of Mohammad Mousavianzadeh, detainees reach 29 / arrested in place of his two sons",
+    "url": "https://kurdpa.net/en/news/2026-12-06-61811"
+   },
+   {
+    "title": "Kurdpa: Abdanan: Mohammad Mousavianzadeh transferred to Ilam Prison after 3 days of arbitrary detention",
+    "url": "https://kurdpa.net/en/news/2026-12-09-61839"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-07",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Tehran",
+  "governorate": "Tehran",
+  "country": "Iran",
+  "lat": 35.69,
+  "lon": 51.39,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that Intelligence Ministry forces raided the Tehran home of Omid Heydarian, a Kurd from Awdenan (Abdanan), on 7 December without a warrant, arrested him and took him to an undisclosed location. Two days later his family still had no information on his whereabouts or any charges. Kurdpa counts him among at least 34 people from Awdenan detained since the 17 November protests.",
+  "sources": [
+   {
+    "title": "Hengaw: Kurdish man Omid Heydarian arrested in Tehran",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-09-18412"
+   },
+   {
+    "title": "Kurdpa: Tehran; arbitrary arrest of Omid Heidarian, Kurdish youth from Abdanan",
+    "url": "https://kurdpa.net/en/news/2026-12-09-61835"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Eywan (Eyvan)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.83,
+  "lon": 46.31,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw reported that Intelligence Ministry forces arrested Rojan Heydarian, an 18-year-old Kurdish woman from Zarneh, Eywan (Eyvan) county, in Eywan on 9 December and took her to an undisclosed location. Sources close to her family said the arrest was over protest-related posts on her social media; her whereabouts and any charges are unknown.",
+  "sources": [
+   {
+    "title": "Hengaw: Intelligence Ministry forces arrest 18-year-old Rojan Heydarian",
+    "url": "https://hengaw.org/en/content/news-general-2026-12-10-18414"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-05",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Kirmaşan (Kermanshah)",
+  "governorate": "Kermanshah",
+  "country": "Iran",
+  "lat": 34.31,
+  "lon": 47.07,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw reported that Iran's cyber police (FATA) detained Rasoul Akbari, a 43-year-old Kurd living in Kirmaşan, on 5 December over his online activity after he answered a telephone summons. Hengaw said he has a mental health condition and is being denied his prescribed medication; his whereabouts and any charges are unknown.",
+  "sources": [
+   {
+    "title": "Hengaw: Rasoul Akbari arrested after summons to cyber police",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-07-18392"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-06",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Berdereş (Bardeh Rash) village, Bane (Baneh)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 36.0,
+  "lon": 45.85,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that Intelligence Ministry agents raided the family home of Bahman Safavi, 38, in Berdereş village, Bane, on 6 December and, not finding him, detained his father Mostafa Safavi in his place. Kurdpa said Bahman was then detained when he went to the Intelligence Department to ask about his father. Hengaw said the father was freed on 7 December and Bahman was released on bail on 8 December.",
+  "sources": [
+   {
+    "title": "Hengaw: Intelligence Ministry agents detain father in Baneh to force son's surrender; both later released",
+    "url": "https://hengaw.org/en/content/news-execution-2026-12-08-18403"
+   },
+   {
+    "title": "Kurdpa: Baneh; Bahman Safavi arrested in place of his father after visiting the Intelligence Department",
+    "url": "https://kurdpa.net/en/news/2026-12-08-61828"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-07",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Girdkeşane (Gerdkashan) village, Şino (Oshnavieh)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 37.04,
+  "lon": 45.1,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw and Kurdpa reported that armed Intelligence Ministry forces from Şino raided the family home of Avin Yousefi, a Kurdish political activist and PDKI member living outside Iran, in Girdkeşane village on 7 December without a warrant. They searched and ransacked the house, seized the phones of her mother, sisters and other relatives, insulted them and threatened to arrest them if they publicised the raid.",
+  "sources": [
+   {
+    "title": "Hengaw: Iranian intelligence forces raid home of Kurdish political activist Avin Yousefi's family",
+    "url": "https://hengaw.org/en/content/news-women-2026-12-07-18396"
+   },
+   {
+    "title": "Kurdpa: Oshnavieh; violent raid by dozens of security forces on the family home of Avin Yousefi",
+    "url": "https://kurdpa.net/en/news/2026-12-07-61817"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-07",
+  "actor": "Iran",
+  "type": "custody death",
+  "place": "Îlam (Ilam) Juvenile Detention and Rehabilitation Center, Îlam (Ilam)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.64,
+  "lon": 46.42,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 1,
+  "civilian": true,
+  "impact": null,
+  "summary": "Hengaw reported on 7 December that Ermia Najafi, a 14-year-old Kurdish boy from Awdenan (Abdanan), shot with shotgun pellets by security forces during the 17 November protests in Awdenan and then arrested, has been held for three weeks in the Îlam juvenile detention centre and tortured there; his family saw that several of his fingernails had been pulled out. Authorities threatened the family that he would not be freed if they publicised his case. When the torture took place was not stated.",
+  "sources": [
+   {
+    "title": "Hengaw: Iranian authorities torture and detain 14-year-old Kurdish child Ermia Najafi",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-07-18394"
+   },
+   {
+    "title": "Mezopotamya Agency: İran'da gözaltına alınan Awdananlı çocuğa işkence yapılmış!",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331386"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Ûrmiye (Urmia) Prison, Ûrmiye (Urmia)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 37.55,
+  "lon": 45.07,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Kurdpa reported on 9 December that Kurdish researcher Kazhal Mobaraki, from Dêwilan (Dehgolan), and her husband, scholar Jamal Ahmadzadeh, from Mehabad (Mahabad), held in Ûrmiye Prison since their arrest in Ûrmiye on 24 June, have been indicted for 'membership in an armed rebel group' and 'acting for the Zionist regime or hostile states', charges that can carry the death penalty, and their case was sent to Branch 2 of the Ûrmiye Revolutionary Court. Kurdpa said the case grew out of her inquiries into the fate of her brother, killed in a clash with the Turkish army.",
+  "sources": [
+   {
+    "title": "Kurdpa: Urmia Prison; case of Kazhal Mobaraki and Jamal Ahmadzadeh referred to the Urmia Revolutionary Court on heavy charges",
+    "url": "https://kurdpa.net/en/news/2026-12-09-61837"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-08",
+  "actor": "Iran",
+  "type": "border shooting",
+  "place": "Merxuz (Markhuz) border area",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.95,
+  "lon": 45.75,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 1,
+  "civilian": true,
+  "impact": null,
+  "summary": "Rojnews, citing Kolbar News, reported that Iranian state forces fired directly on kolbar Hamid Rahmanpour, 32, from Qurededere village, Seqiz (Saqqez), in the Merxuz border area on 8 December, hitting him in the head; he was taken to hospital in Seqiz in serious condition. Rojnews said it was the second shooting of a kolbar since the start of December. The exact location of the Merxuz border area was not given, so the map point is approximate.",
+  "sources": [
+   {
+    "title": "Rojnews: Kolberek bi sextî birîndar kra (Sorani)",
+    "url": "https://rojnews.news/?p=751625"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-06",
+  "actor": "Other",
+  "type": "property attack",
+  "place": "Mehlec junction, Hesekê (Al-Hasakah)",
+  "governorate": "Hasakah",
+  "country": "Syria",
+  "lat": 36.52,
+  "lon": 40.73,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "ANF and Mezopotamya Agency reported that unidentified people vandalised and tore down the large portrait of fallen YPJ commander Arîn Mîrkan at the Mehlec junction at the north-western entrance of Hesekê on the evening of 6 December. Residents repaired and rehung it, and Mezopotamya Agency reported it was vandalised a second time the next day; the Internal Security Forces said they would cordon off the area.",
+  "sources": [
+   {
+    "title": "ANF: Internal Security Forces rehang portrait of Arin Mirkan in Hesekê",
+    "url": "https://english.anf-news.com/rojava-syria/internal-security-forces-rehang-portrait-of-arin-mirkan-in-heseke-88537"
+   },
+   {
+    "title": "Mezopotamya Agency: Arîn Mîrkan photograph targeted in Hesekê",
+    "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/331338"
+   },
+   {
+    "title": "Mezopotamya Agency: Arîn Mîrkan'ın fotoğrafına ikinci saldırı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331328"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-08",
+  "actor": "Other",
+  "type": "mob attack",
+  "place": "Tey (al-Tay) neighbourhood, Qamişlo (Qamishli)",
+  "governorate": "Hasakah",
+  "country": "Syria",
+  "lat": 37.04,
+  "lon": 41.22,
+  "precision": "approximate",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "North Press, Rudaw, Hawar News and ANF reported that during celebrations of the second anniversary of the fall of the Assad regime on 8 December, groups from Til Hemîs (Tal Hamis) and Qamişlo's Arab-majority countryside entered the Tey neighbourhood, some armed, chanting anti-Kurdish and anti-SDF slogans and trying to move towards Kurdish neighbourhoods; they threw stones at the Kurdish-led Internal Security Forces and fired shots. One person was killed and two or three injured, including a security force member. Accounts of the death differ: Hesekê's deputy governor said gunmen on vehicles fired on civilians, while Rudaw's reporter said the dead man was an Arab protester shot by security forces. Who fired the fatal shot is not confirmed.",
+  "sources": [
+   {
+    "title": "North Press: One killed, 3 injured as tensions escalate during Qamishli celebrations",
+    "url": "https://npasyria.com/en/144465/"
+   },
+   {
+    "title": "Rudaw: One killed, two injured after clashes erupted on Assad ouster anniversary in Qamishli",
+    "url": "https://www.rudaw.net/english/categories/syria/1080511/one-killed-two-injured-after-clashes-erupted-on-assad-ouster-anniversary-in-qamishli"
+   },
+   {
+    "title": "Hawar News: Agitators attack ISF in al-Tay neighborhood",
+    "url": "https://hawarnews.com/en/agitators-attack-isf-in-al-tay-neighborhood"
+   },
+   {
+    "title": "ANF: Call for social peace against provocation in Qamişlo",
+    "url": "https://english.anf-news.com/rojava-syria/call-for-social-peace-against-provocation-in-qamislo-88554"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-10",
+  "actor": "Other",
+  "type": "killing",
+  "place": "Near Helebce (Halabja) Park, Qamişlo (Qamishli)",
+  "governorate": "Hasakah",
+  "country": "Syria",
+  "lat": 37.05,
+  "lon": 41.23,
+  "precision": "approximate",
+  "killed": 1,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "ANF, Hawar News and Nûçe TV reported that unidentified gunmen in a car shot dead a young Kurdish man near Helebce Park in Qamişlo on the evening of 10 December, hitting him in the head and abdomen. He was not named and the motive is unknown. North Press reported that the Internal Security Forces arrested several suspects in a separate fatal shooting during the 8 December celebrations.",
+  "sources": [
+   {
+    "title": "ANF: Young man killed in Qamişlo",
+    "url": "https://english.anf-news.com/rojava-syria/young-man-killed-in-qamislo-88585"
+   },
+   {
+    "title": "Hawar News: Young man shot dead in Qamishlo",
+    "url": "https://hawarnews.com/en/young-man-shot-dead-in-qamishlo"
+   },
+   {
+    "title": "Nûçe TV: Ciwanekî Kurd li Qamişloyê hat kuştin",
+    "url": "https://nucetv.net/ciwaneki-kurd-li-qamisloye-hat-kustin"
+   },
+   {
+    "title": "ANF Kurmancî: Li Qamişloyê ciwanek hat qetilkirin",
+    "url": "https://kurmanci.anf-news.com/rojava-sUriye/li-qamisloye-ciwanek-hat-qetilkirin-219452"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-11",
+  "actor": "Other",
+  "type": "killing",
+  "place": "Eşrefiyê (Ashrafiyeh) neighbourhood, Efrîn (Afrin)",
+  "governorate": "Aleppo",
+  "country": "Syria",
+  "lat": 36.51,
+  "lon": 36.86,
+  "precision": "approximate",
+  "killed": 1,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "Hawar News reported on 11 December that thieves cut the electricity to the Efrîn home of Ahmed Mohammed Mous (Ahmed Ka'wan Abo Salah), an elderly man from Çeqmeqa Biçûk (Jaqmaq Saghir) village in Reco (Rajo), between 4 and 5 am and stabbed him in the chest when he opened the door; he died and the attackers looted the house. The exact date and the attackers' identity were not stated. Hawar said his home had been robbed before and listed other recent attacks on elderly people in Efrîn.",
+  "sources": [
+   {
+    "title": "Hawar News: Elderly man killed inside his home in Afrin",
+    "url": "https://hawarnews.com/en/elderly-man-killed-inside-his-home-in-afrin"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-10",
+  "actor": "Other",
+  "type": "property attack",
+  "place": "Şêx Hemîd shrine, Qestel Cindo village, Şera (Sharran), Efrîn (Afrin)",
+  "governorate": "Aleppo",
+  "country": "Syria",
+  "lat": 36.62,
+  "lon": 36.97,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "Nûçe TV reported on 10 December that the Yazidi shrine of Şêx Hemîd in Qestel Cindo village, Şera district of Efrîn, was looted and wrecked again, a week after villagers had restored it. Nûçe TV said Yazidi shrines in the area were looted and damaged and trees around them cut by armed groups after the Turkish occupation of Efrîn. Who carried out the latest attack was not stated.",
+  "sources": [
+   {
+    "title": "Nûçe TV: Li Efrînê Mezargeha Şêx Hemîd a Êzidiyan hat talankirin",
+    "url": "https://nucetv.net/li-efrine-mezargeha-sex-hemid-a-ezidiyan-hat-talankirin"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-11",
+  "actor": "Other",
+  "type": "property attack",
+  "place": "Girê Spî (Tal Abyad) border crossing",
+  "governorate": "Raqqa",
+  "country": "Syria",
+  "lat": 36.69,
+  "lon": 38.95,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "Hawar News reported that books brought by four Kurdish publishers from the Turkish state's side of the border, Lêwî, Radoz, Aryan and Aram, were held at the Girê Spî crossing on the Syrian side as they travelled to the 10th Qamişlo International Book Fair, which opened on 11 December; the delegations were let through but the books were not. No reason was given and the authority that held the books was not named. A fair organiser said they might be released the next day.",
+  "sources": [
+   {
+    "title": "Hawar News: Four Northern Kurdistan publishers barred from Qamishlo Book Fair",
+    "url": "https://hawarnews.com/en/four-northern-kurdistan-publishers-barred-from-qamishlo-book-fair"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Other",
+  "type": "property attack",
+  "place": "Yazidi section of the municipal cemetery, Goch, Kleve district",
+  "governorate": "North Rhine-Westphalia",
+  "country": "Germany",
+  "lat": 51.68,
+  "lon": 6.16,
+  "precision": "exact",
+  "killed": 0,
+  "injured": 0,
+  "civilian": null,
+  "impact": null,
+  "summary": "ANF reported that unknown people sprayed swastikas on four Yazidi gravestones and the letters 'AfD' on another in the Yazidi section of the municipal cemetery in Goch, Germany, on the night of 9 December; only the Yazidi section was affected. Kleve police brought in the state security division, and Yazidi organisations including NAV-YEK called for the possible religious-hatred motive to be investigated.",
+  "sources": [
+   {
+    "title": "ANF: Yazidi graves in Germany desecrated with swastikas and AfD graffiti",
+    "url": "https://english.anf-news.com/news/yazidi-graves-in-germany-desecrated-with-swastikas-and-afd-graffiti-88596"
+   },
+   {
+    "title": "ANF Türkçe: Almanya'da Êzidîlerin mezarlığına saldırı",
+    "url": "https://anf-news.com/avrupa/almanya-da-Ezidilerin-mezarligina-saldiri-236424"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Turkey",
+  "type": "arrest",
+  "place": "Mûş (Muş)",
+  "governorate": "Muş",
+  "country": "Turkey",
+  "lat": 38.75,
+  "lon": 41.49,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency and ANF reported that Turkish police detained six young members of the Union of Communalist Kurdish Youth (YCK-KURD) in Mûş for handing out leaflets and putting up stickers for the group's founding congress in Amed on 13 December. They were released after giving statements, but each was fined 115,000 lira under the Misdemeanours Law; lawyers said they would appeal. The report was published on 9 December; the exact date of the detentions was not given.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Mûş ve Dêrsim'de 8 genç gözaltına alındı",
+    "url": "https://mezopotamyaajansi.com/GENLK/content/view/331566"
+   },
+   {
+    "title": "ANF Türkçe: Mûş'ta 6 genç gözaltına alındı",
+    "url": "https://anf-news.com/kurdIstan/mus-ta-6-genc-gozaltina-alindi-236373"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Turkey",
+  "type": "arrest",
+  "place": "Sihenk neighbourhood, Dêrsim (Tunceli)",
+  "governorate": "Tunceli",
+  "country": "Turkey",
+  "lat": 39.11,
+  "lon": 39.55,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported that Turkish police detained two university students in the Sihenk neighbourhood of Dêrsim while they were handing out leaflets for the founding congress of the Union of Communalist Kurdish Youth (YCK-KURD), and that police beat other students who protested. The report was published on 9 December; the exact date was not given.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Mûş ve Dêrsim'de 8 genç gözaltına alındı",
+    "url": "https://mezopotamyaajansi.com/GENLK/content/view/331566"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Turkey",
+  "type": "raid",
+  "place": "Near Geçimli gendarmerie post, Çelê (Çukurca), Colemêrg (Hakkari)",
+  "governorate": "Hakkari",
+  "country": "Turkey",
+  "lat": 37.3,
+  "lon": 43.75,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported that plainclothes Turkish gendarmes in an unmarked car chased four young men returning from the Üzümlü border crossing near the Geçimli gendarmerie post in Çelê, forced them to stop beside the Zap river, insulted and attacked them, and one drew a gun; the men, who earn a living carrying goods legally through the crossing, filmed part of the incident. The gendarmes said they had a tip about drugs but did not search the car. The report was published on 9 December; the exact date was not given.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Sınır kapısından dönen gençler askerlerin saldırısına uğradı",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331567"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "date": "2026-12-09",
+  "actor": "Turkey",
+  "type": "arrest",
+  "place": "İzmir",
+  "governorate": "İzmir",
+  "country": "Turkey",
+  "lat": 38.42,
+  "lon": 27.14,
+  "precision": "approximate",
+  "killed": 0,
+  "injured": null,
+  "civilian": true,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported that at the first hearing at İzmir 2nd Juvenile High Criminal Court on 9 December, a prosecutor asked for a sentence on a charge of 'organisation propaganda' against a 17-year-old, E.A., detained over social media posts showing an Amedspor match, a poster of jailed former HDP co-chair Selahattin Demirtaş and the flag of the Kurdistan Region. The hearing was adjourned to 18 February 2027.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Demirtaş ve Amedspor paylaşımlarına ceza talebi",
+    "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331562"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "date": "2026-12-10",
+  "actor": "Other",
+  "category": "water",
+  "place": "Germgê stream, Sorbitnê village, Silopiya (Silopi), Şirnex (Şırnak)",
+  "governorate": "Şırnak",
+  "country": "Turkey",
+  "lat": 37.25,
+  "lon": 42.47,
+  "precision": "approximate",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "Mezopotamya Agency reported on 10 December that the Şirnex Bar Association filed a criminal complaint over coal mines in Sorbitnê village, Silopiya, whose dynamite blasting has sent coal into the Germgê stream, which flows on into the Hêzil river and across the state border into the Kurdistan Region. The bar blamed the mine operators and Turkish state officials who failed to inspect them. The agency also reported heavy smoke from the Ciner Group's Silopi thermal power plant at the foot of Cûdî mountain.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Silopiya'daki doğa talanına suç duyurusu: Derelere kömür akıyor",
+    "url": "https://mezopotamyaajansi.com/EKOLOJI/content/view/331623"
+   },
+   {
+    "title": "Mezopotamya Agency (Kurmancî): Li Silopiyayê li dijî talankirina xwezayê serî li dozgeriyê hat dayîn",
+    "url": "https://mezopotamyaajansi.com/kr/EKOLOJI/content/view/331629"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "date": "2026-12-11",
+  "actor": "Other",
+  "category": "deforestation",
+  "place": "Heybet Sultan forest, Koye (Koya)",
+  "governorate": "Erbil",
+  "country": "Iraq",
+  "lat": 36.09,
+  "lon": 44.65,
+  "precision": "approximate",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "summary": "Rojnews reported on 11 December that pine trees in the Heybet Sultan forest near Koye are being felled by unidentified people; an environmental activist said the cut trees were still green and had been felled about seven to ten days earlier. Koye's forestry and environmental protection office said it was aware of the felling and was following it up legally. No one has been identified.",
+  "sources": [
+   {
+    "title": "Rojnews: Felling of Heybet Sultan forest trees causes great concern (Sorani)",
+    "url": "https://rojnews.news/?p=751761"
+   }
+  ]
+ }
+]
