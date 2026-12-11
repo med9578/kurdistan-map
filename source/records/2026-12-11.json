@@ -634,7 +634,7 @@
  {
   "record": "attack",
   "injured": null,
-  "civilian": true,
+  "civilian": null,
   "impact": null,
   "killed": 0,
   "date": "2026-12-11",
@@ -669,7 +669,7 @@
  {
   "record": "attack",
   "injured": null,
-  "civilian": true,
+  "civilian": null,
   "impact": null,
   "killed": 0,
   "date": "2026-12-11",
@@ -708,7 +708,7 @@
  {
   "record": "attack",
   "injured": null,
-  "civilian": true,
+  "civilian": null,
   "impact": null,
   "killed": 0,
   "date": "2026-12-04",
@@ -735,7 +735,7 @@
  {
   "record": "attack",
   "injured": null,
-  "civilian": true,
+  "civilian": null,
   "impact": null,
   "killed": 0,
   "date": "2026-12-02",
@@ -758,7 +758,7 @@
  {
   "record": "attack",
   "injured": null,
-  "civilian": true,
+  "civilian": null,
   "impact": null,
   "killed": 0,
   "date": "2026-12-04",
