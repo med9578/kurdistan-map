@@ -1,0 +1,60 @@
+[
+ {"record": "attack", "date": "2026-12-03", "actor": "Turkey", "type": "custody death",
+  "place": "Güllüce gendarmerie station, Meleqemer (Güllüce) village, Qulp (Tuzluca), Îdir (Iğdır)", "governorate": "Iğdır", "country": "Turkey",
+  "lat": 40.03, "lon": 43.62, "precision": "approximate", "killed": 0, "injured": 3, "civilian": true, "impact": null, "unconfirmed": true,
+  "summary": "Mezopotamya Agency reported on 12 December that three villagers from Meleqemer (Güllüce), in Qulp (Tuzluca) district of Îdir, were beaten at the Güllüce gendarmerie station on the night of 3 December, stripped naked and tortured in the snow for about two hours, after the father of a girl and two young men confronted a plainclothes gendarmerie sergeant who had taken her into his car. One of the men, İ.Y., told the agency that officers called them 'terrorists' and threatened to put them in 'yellow body bags'. According to a parliamentary question by DEM Party MP Yılmaz Hun, gendarmes pressured hospital staff not to record the injuries, the men later obtained medical reports showing signs of beating, and they were threatened during proceedings at the prosecutor's office. The account comes from the men and the MP's motion; it has not been independently confirmed, and no official response or investigation had been reported.",
+  "sources": [
+   {"title": "Mezopotamya Agency: DEM Party MP brings gendarmerie violence in Îdir to parliament", "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/331788"},
+   {"title": "Mezopotamya Agency: Meclis'e taşındı: Askerler 3 kişiyi karın içinde işkenceye maruz bıraktı", "url": "https://mezopotamyaajansi.com/GENCLIK/content/view/331779"}
+  ]},
+ {"record": "attack", "date": "2026-12-10", "actor": "Other", "type": "mob attack",
+  "place": "Near Xeznê (Khazneh) village, Mount Kewkeb (Kawkab) road, Hesekê (Al-Hasakah)", "governorate": "Hasakah", "country": "Syria",
+  "lat": 36.56, "lon": 40.86, "precision": "approximate", "killed": 0, "injured": 0, "civilian": false, "impact": null,
+  "summary": "Hawar News reported on 10 December that unidentified gunmen on a motorcycle attacked a checkpoint of the Kurdish-led Internal Security Forces near Xeznê village on the Mount Kewkeb road in the Hesekê countryside, and the security forces returned fire. No injuries were reported. The attackers and their motive were not identified.",
+  "sources": [
+   {"title": "Hawar News: Armed attack targets security checkpoint in Hasakah", "url": "https://hawarnews.com/en/armed-attack-targets-security-checkpoint-in-hasakah"},
+   {"title": "ANF Kurmancî: Li gundewarê Hesekê êrişî benda kontrolê hat kirin", "url": "https://kurmanci.anf-news.com/rojava-sUriye/li-gundeware-heseke-erisi-benda-kontrole-hat-kirin-219455"},
+   {"title": "Mezopotamya Agency: Hesekê'de İç Güvenlik kontrol noktasına saldırı", "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331667"}
+  ]},
+ {"record": "attack", "date": "2026-12-10", "actor": "Iran", "type": "arrest",
+  "place": "Ûrmiye (Urmia) Central Prison, Ûrmiye (Urmia)", "governorate": "West Azerbaijan", "country": "Iran",
+  "lat": 37.55, "lon": 45.07, "precision": "approximate", "killed": 0, "injured": null, "civilian": null, "impact": null,
+  "summary": "Hengaw reported on 10 December that Ali Hamid, a Kurd from Kobanê, has begun serving a five-year prison sentence in the Ershad ward of Ûrmiye Central Prison. Branch 2 of the Ûrmiye Revolutionary Court sentenced him for 'membership in the People's Protection Units (YPG)'. IRGC Intelligence forces arrested him in October 2025 in Qeshlaq village near Ûrmiye as he travelled through Iran towards Europe; sources said he had left the YPG and gone to work in the Kurdistan Region before setting out. He was held in an IRGC Intelligence detention centre and denied a lawyer, family visits and phone calls.",
+  "sources": [
+   {"title": "Hengaw: Ali Hamid from Kobani begins five-year sentence in Urmia prison", "url": "https://hengaw.org/en/content/news-sentences-2026-12-10-18416"}
+  ]},
+ {"record": "attack", "date": "2026-12-11", "actor": "Turkey", "type": "censorship",
+  "place": "Istanbul Courthouse, Çağlayan, Istanbul", "governorate": "Istanbul", "country": "Turkey",
+  "lat": 41.07, "lon": 28.98, "precision": "approximate", "killed": 0, "injured": null, "civilian": null, "impact": null,
+  "summary": "Mezopotamya Agency, ANF and Bianet reported on 11 December that the Istanbul Chief Public Prosecutor's Office opened an investigation into the Kurdish daily Yeni Yaşam after a complaint filed from Artvin through the Presidential Communication Centre (CİMER), and questioned its managing editor Ahmet Güneş at the Istanbul Courthouse in Çağlayan. Prosecutors asked why the paper's Instagram account had published commemorations of deceased PKK members and statements by PKK leaders. Güneş said the reports were journalism about the peace process and its parties; Bianet noted such investigations had stopped after the peace process began.",
+  "sources": [
+   {"title": "Mezopotamya Agency: Yeni Yaşam Gazetesi hakkında soruşturma", "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331727"},
+   {"title": "ANF: Investigation launched into Yeni Yaşam newspaper", "url": "https://english.anf-news.com/freedom-of-the-press/investigation-launched-into-yeni-yasam-newspaper-88601"},
+   {"title": "ANF Türkçe: Yeni Yaşam gazetesi hakkında soruşturma", "url": "https://anf-news.com/guncel/yeni-yasam-gazetesi-hakkinda-sorusturma-236441"},
+   {"title": "Bianet: Pro-Kurdish daily investigated over coverage of PKK despite group's disbandment", "url": "https://bianet.org/haber/pro-kurdish-daily-investigated-over-coverage-of-pkk-despite-groups-disbandment-326302"},
+   {"title": "Bianet: Yeni Yaşam gazetesine soruşturma", "url": "https://bianet.org/haber/yeni-yasam-gazetesine-sorusturma-326297"}
+  ]},
+ {"record": "attack", "date": "2026-12-12", "actor": "Iraq", "type": "arrest",
+  "place": "Baghdad", "governorate": "Baghdad", "country": "Iraq",
+  "lat": 33.31, "lon": 44.37, "precision": "approximate", "killed": 0, "injured": null, "civilian": true, "impact": null,
+  "summary": "Rojnews and Hawar News reported on 12 December that Iraqi security forces in Baghdad detained Rami al-Hamdani, correspondent of the Kurdish news agency Rojnews, independent journalist Omar al-Anbaki and several other media workers in a sudden sweep, without a legal order and without giving a reason. No authority had explained the detentions or said which body carried them out. Whether al-Hamdani himself is Kurdish was not stated; the record is mapped as an attack on Kurdish media.",
+  "sources": [
+   {"title": "Rojnews: Le Bexda peyamnêrî Rojnews û rojnamenûsêkî dîke destgîrkran", "url": "https://rojnews.news/?p=752212"},
+   {"title": "Hawar News: Journalists, media technicians detained in Baghdad", "url": "https://hawarnews.com/en/journalists-media-technicians-detained-in-baghdad"}
+  ]},
+ {"record": "attack", "date": "2026-12-12", "actor": "Other", "type": "censorship",
+  "place": "Sera square, Silêmanî (Sulaymaniyah)", "governorate": "Sulaymaniyah", "country": "Iraq",
+  "lat": 35.56, "lon": 45.43, "precision": "approximate", "killed": 0, "injured": null, "civilian": null, "impact": null,
+  "summary": "Rojnews reported that on 12 December security forces in Silêmanî seized the equipment of a Rojnews team covering a protest in front of the city's Sera against high fuel and electricity prices and fuel shortages, and twice dispersed the protesters. Rojnews did not say which security force was involved or whether anyone was hurt or detained.",
+  "sources": [
+   {"title": "Rojnews: Le Bexda peyamnêrî Rojnews û rojnamenûsêkî dîke destgîrkran (Silêmanî section)", "url": "https://rojnews.news/?p=752212"},
+   {"title": "Rojnews: Le Silêmanî xopîşandan le dijî giranî û nebûnî sûtemenî berêveçû", "url": "https://rojnews.news/?p=752199"}
+  ]},
+ {"record": "attack", "date": "2020-06", "actor": "Other", "type": "raid",
+  "place": "Eşrefiyê (Ashrafiyeh) neighbourhood, Efrîn (Afrin)", "governorate": "Aleppo", "country": "Syria",
+  "lat": 36.515, "lon": 36.87, "precision": "approximate", "killed": 1, "injured": null, "civilian": true, "impact": null, "unconfirmed": true,
+  "summary": "Kurdistan24 reported on 11 December 2026, citing documents from a fact-finding committee of Efrîn figures and Ibrahim Shekho of the Afrin Human Rights Organization, that in June 2020 gunmen of the al-Jabha al-Shamiya faction raided the home of Osman Majid Naasan, a Kurd in Efrîn's Eşrefiyê neighbourhood, seized the house and detained the whole family. Naasan, two of his sons, his daughter-in-law Jalila (Jilan) Jamal and her two young children are said to be still held in al-Ra'i prison north of Aleppo, run by the Sultan Murad Division, where rights groups say about 24 women and seven children face torture and ransom demands. Shekho said Jalila's husband, Jankin, died under torture. These details come from the family, the committee's documents and a rights group and have not been independently confirmed; the date and place of Jankin's death are not known.",
+  "sources": [
+   {"title": "Kurdistan24: Children spend years behind bars as Kurdish family's ordeal unfolds in Syria", "url": "https://www.kurdistan24.net/en/story/959425/children-spend-years-behind-bars-as-kurdish-familys-ordeal-unfolds-in-syria"}
+  ]}
+]
