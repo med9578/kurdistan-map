@@ -49,6 +49,7 @@ button{cursor:pointer}
 .menu{position:absolute;z-index:930;top:calc(68px + env(safe-area-inset-top,0px));left:max(12px,env(safe-area-inset-left,0px));width:min(300px,calc(100% - 24px));border-radius:20px;padding:6px;display:flex;flex-direction:column;gap:2px}
 .mi{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;border-radius:14px;padding:12px 14px;font-size:15px;font-weight:600;color:var(--ink);text-align:start}
 .mi:hover,.mi[aria-pressed="true"]{background:var(--card)}
+a.mi{text-decoration:none}
 .mi svg{width:22px;height:22px;flex:none}
 .mi.key{background:var(--accent);color:var(--on-accent);font-weight:700}
 .mi.key .g{display:flex;gap:3px;align-items:center;flex:none}
@@ -471,6 +472,7 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
     <button class="mi" data-tab="R" aria-pressed="false"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/></svg><span data-t="searchList"></span></button>
     <button class="mi" data-tab="F" aria-pressed="false"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75"/></svg><span data-t="tabFilters"></span></button>
     <button class="mi" id="aboutBtn" aria-haspopup="dialog"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"/></svg><span data-t="tabAbout"></span></button>
+    <a class="mi" id="dmLink" href="https://med9578.github.io/Kurdistan-democracy-monitor/"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z"/></svg><span data-t="dmLink"></span></a>
   </nav>
   <button class="latest glass" id="latest" hidden></button>
   <button class="yearbtn glass" id="yearBtn" aria-haspopup="dialog"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5"/></svg><span id="yearCur"></span><svg class="hi dn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg></button>
@@ -828,6 +830,10 @@ Object.assign(STR.ku, {lgTitle:"Nîşan", lgHide:"Nîşanan veşêre", lgWhat:"�
 Object.assign(STR.ckb, {lgTitle:"هێماکان", lgHide:"هێماکان بشارەوە", lgWhat:"چی ڕوویدا", lg_air:"هێرشی ئاسمانی", introKey:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین؛ لە گرووپێک بدە بۆ بینینی وردەکاری.", wKey3:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین. ئەگەر داتخستبێت، لە «هێماکان» بدە."});
 Object.assign(STR.tr, {lgTitle:"Semboller", lgHide:"Sembolleri gizle", lgWhat:"Ne oldu", lg_air:"Hava saldırıları", introKey:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir; ayrıntı için bir gruba dokun.", wKey3:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir. Kapattıysan «Semboller»e dokun."});
 Object.assign(STR.en, {lgTitle:"Key", lgHide:"Hide the key", lgWhat:"What happened", lg_air:"Air attacks", introKey:"The key on the map shows what the colours and icons mean; tap a group to see each kind.", wKey3:"The key on the map shows what the colours and icons mean. If you closed it, tap “Key”."});
+Object.assign(STR.ku, {dmLink:"Çavdêriya Demokrasiyê"});
+Object.assign(STR.ckb, {dmLink:"چاودێریی دیموکراسی"});
+Object.assign(STR.tr, {dmLink:"Demokrasi İzleyicisi"});
+Object.assign(STR.en, {dmLink:"Democracy Monitor"});
 Object.assign(STR.en, {introBack:"The map is updated every week."});
 Object.assign(STR.en, {moreOpts:"More options", nFilters:"{n} filters on", welcomeBack:"Welcome back", introNew:"{n} new records since your last visit"});
 Object.assign(STR.ckb, {langH:"زمان", latest:"دوایین هێرش"});
