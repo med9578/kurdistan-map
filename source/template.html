@@ -788,7 +788,18 @@ Object.assign(STR.tr, {"parts": "Devlet sınırlarına göre", "part": "Kürdist
 Object.assign(STR.en, {"parts": "By state borders", "part": "Kurdistan"});
 STR.ar = /*__STR_AR__*/{};
 /* Sorani names for governorates and map labels */
+const GOV_AR = {Duhok:"دهوك", Erbil:"هولير (أربيل)", Sulaymaniyah:"السليمانية", "Al Sulaymaniyah":"السليمانية", Kirkuk:"كركوك", Nineveh:"نينوى", Hasakah:"الحسكة", "Al Hasakeh":"الجزيرة (الحسكة)", Aleppo:"حلب", Raqqa:"الرقة", "Deir ez-Zor":"دير الزور", Kurdistan:"سنه (محافظة كردستان)", Kermanshah:"كرماشان (كرمانشاه)", "West Azerbaijan":"أورمية (أذربيجان الغربية)", Ilam:"إيلام", Hakkari:"جولمرك (هكاري)", Sirnak:"شرناخ", Van:"وان", Diyarbakir:"آمد (ديار بكر)", Mardin:"ماردين", Batman:"إيله (باطمان)", Siirt:"سيرت", Bitlis:"بدليس", Mus:"موش", Tunceli:"ديرسم (تونجلي)", Bingol:"جوليك (بينغول)", Agri:"آغري"};
 const GOV_CKB = {Duhok:"دهۆک", Erbil:"هەولێر", Sulaymaniyah:"سلێمانی", "Al Sulaymaniyah":"سلێمانی", Kirkuk:"کەرکووک", Nineveh:"نەینەوا", Hasakah:"حەسەکە", "Al Hasakeh":"جزیرە (حەسەکە)", Aleppo:"حەلەب", Raqqa:"ڕەققە", "Deir ez-Zor":"دێرەزوور", Kurdistan:"سنە (کوردستان)", Kermanshah:"کرماشان", "West Azerbaijan":"ورمێ", Ilam:"ئیلام", Hakkari:"جۆلەمێرگ", Sirnak:"شرناخ", Van:"وان", Diyarbakir:"ئامەد", Mardin:"ماردین", Batman:"ئێلح", Siirt:"سێرت", Bitlis:"بەدلیس", Mus:"مووش", Tunceli:"دێرسم", Bingol:"چەولیگ", Agri:"ئاگری"};
+const LBL_AR = {KURDISTAN:"كردستان", "Hewlêr":"هولير", Duhok:"دهوك", "Silêmanî":"السليمانية", "Kerkûk":"كركوك", "Mûsil":"الموصل",
+  "Qamişlo":"قامشلو", "Kobanî":"كوباني", "Hesekê":"الحسكة", Amed:"آمد", Wan:"وان", Mehabad:"مهاباد", Sine:"سنه", "Kirmaşan":"كرماشان", "Ûrmiye":"أورمية", Heleb:"حلب",
+  Reqa:"الرقة", Riha:"رها", "Meletî":"ملاطية", Erzerom:"أرضروم", "Zaxo":"زاخو", "Şengal":"شنكال", "Mexmûr":"مخمور", Helebce:"حلبجة", Koye:"كويه", Soran:"سوران", Ranya:"رانية",
+  Qeladize:"قلعة دزه", "Amêdî":"العمادية", "Akrê":"عقرة", Kelar:"كلار", "Xaneqîn":"خانقين", "Efrîn":"عفرين", Minbic:"منبج", "Dêrik":"ديريك", "Amûdê":"عامودا", "Serêkaniyê":"سري كانيه",
+  "Girê Spî":"كري سبي", "Colemêrg":"جولمرك", "Şirnex":"شرناخ", "Cizîr":"جزير", "Nisêbîn":"نصيبين", "Mêrdîn":"ماردين", "Êlih":"إيله", "Sêrt":"سيرت", "Bedlîs":"بدليس", "Mûş":"موش",
+  "Çewlîg":"جوليك", Dersim:"ديرسم", "Xarpêt":"خربوت", "Semsûr":"سمسور", "Agirî":"آغري", Gever:"كفر", Bane:"بانه", "Merîwan":"مريوان", Seqiz:"سقز", Bokan:"بوكان",
+  "Serdeşt":"سردشت", "Pîranşar":"بيرانشهر", "Şino":"شنو", Pawe:"باوه", Xoy:"خوي", "Qesrê Şîrîn":"قصر شيرين", "Penciwên":"بنجوين", "Sîdekan":"سيدكان", "Batîfa":"باطوفة",
+  "Kanî Masî":"كاني ماسي", "Çemçemal":"جمجمال", Dukan:"دوكان", Seyidsadiq:"سيد صادق", "Til Temir":"تل تمر", "Dirbêsiyê":"الدرباسية", "Ain Îsa":"عين عيسى", "Til Rifet":"تل رفعت",
+  "Hacî Omeran":"حاج عمران", "Çelê":"جلي", "Şemzînan":"شمزينان", Qilaban:"قلابان", "Silopî":"سلوبي", "Heskîf":"حسنكيف",
+  "Çiyayê Qendîl":"جبل قنديل", "Çiyayê Cûdî":"جبل جودي", "Çiyayê Gare":"جبل كارة", "Çiyayê Şengalê":"جبل شنكال"};
 const LBL_CKB = {KURDISTAN:"کوردستان", "Hewlêr":"هەولێر", Duhok:"دهۆک", "Silêmanî":"سلێمانی", "Kerkûk":"کەرکووک", "Mûsil":"مووسڵ",
   "Qamişlo":"قامیشلۆ", "Kobanî":"کۆبانێ", "Hesekê":"حەسەکە", Amed:"ئامەد", Wan:"وان", Mehabad:"مەهاباد", Sine:"سنە", "Kirmaşan":"کرماشان", "Ûrmiye":"ورمێ", Heleb:"حەلەب",
   Reqa:"ڕەققە", Riha:"ڕوها", "Meletî":"مەلەتی", Erzerom:"ئەرزەڕۆم", "Zaxo":"زاخۆ", "Şengal":"شنگال", "Mexmûr":"مەخموور", Helebce:"هەڵەبجە", Koye:"کۆیە", Soran:"سۆران", Ranya:"ڕانیە",
@@ -800,9 +811,9 @@ const LBL_CKB = {KURDISTAN:"کوردستان", "Hewlêr":"هەولێر", Duhok:"
   "Hacî Omeran":"حاجی ئۆمەران", "Çelê":"چەلێ", "Şemzînan":"شەمزینان", Qilaban:"قلابان", "Silopî":"سلۆپی", "Heskîf":"حەسکیف",
   "Çiyayê Qendîl":"چیای قەندیل", "Çiyayê Cûdî":"چیای جوودی", "Çiyayê Gare":"چیای گارە", "Çiyayê Şengalê":"چیای شنگال"};
 /* Arabic: Kurdish names in standard Arabic letters, derived from the Sorani spellings */
-const toAr = s => s && s.replace(/ێ/g,"ي").replace(/ی/g,"ي").replace(/ۆ/g,"و").replace(/ڵ/g,"ل").replace(/ڕ/g,"ر").replace(/ە/g,"ه").replace(/ڤ/g,"ف").replace(/پ/g,"ب").replace(/چ/g,"ج").replace(/گ/g,"ك").replace(/ک/g,"ك").replace(/ژ/g,"ج");
+const toAr = s => s && s.replace(/ێ/g,"ي").replace(/ی/g,"ي").replace(/ۆ/g,"و").replace(/ڵ/g,"ل").replace(/ڕ/g,"ر").replace(/ە(?=[\u0600-\u06FF])/g,"").replace(/ە/g,"ه").replace(/وو/g,"و").replace(/ڤ/g,"ف").replace(/پ/g,"ب").replace(/چ/g,"ج").replace(/گ/g,"ك").replace(/ک/g,"ك").replace(/ژ/g,"ج");
 const RTL = () => LANG === "ckb" || LANG === "ar";
-const govName = g => LANG === "ckb" ? GOV_CKB[g] || g : LANG === "ar" ? (GOV_CKB[g] ? toAr(GOV_CKB[g]) : g) : KU[g] || ADM_KU[g] || g;
+const govName = g => LANG === "ckb" ? GOV_CKB[g] || g : LANG === "ar" ? (GOV_AR[g] || (GOV_CKB[g] ? toAr(GOV_CKB[g]) : g)) : KU[g] || ADM_KU[g] || g;
 const BACK = () => (RTL() ? "→ " : "← ") + T("back");
 
 let LANG = "ckb";
@@ -962,7 +973,7 @@ function sizeOf(d) {
 }
 /* dates as people say them */
 function fdate(d) {
-  if (d.period) return d.period;
+  if (d.period) return d.period.replace("present", {ku:"niha", ckb:"ئێستا", tr:"bugün", ar:"الآن"}[LANG] || "present");
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d.date || ""); if (!m) return d.date || "";
   const day = +m[3], mon = T("months")[+m[2] - 1], y = m[1];
   return LANG === "ckb" ? `${day}ی ${mon}ی ${y}` : LANG === "en" ? `${day} ${mon} ${y}` : `${day} ${mon} ${y}`;
@@ -1057,7 +1068,7 @@ const LABELS = [
 ];
 const lblMarkers = LABELS.map(([cls, t, lat, lon]) => ({cls, m:L.marker([lat, lon], {interactive:false, keyboard:false, zIndexOffset:-1000,
   icon:lblIcon(cls, t)}), t}));
-function lblIcon(cls, t) { return L.divIcon({className:"lbl " + cls, html:`<span>${esc(cls === "state" ? T(t) : LANG === "ckb" && LBL_CKB[t] ? LBL_CKB[t] : LANG === "ar" && LBL_CKB[t] ? toAr(LBL_CKB[t]) : t)}</span>`, iconSize:[0,0]}); }
+function lblIcon(cls, t) { return L.divIcon({className:"lbl " + cls, html:`<span>${esc(cls === "state" ? T(t) : LANG === "ckb" && LBL_CKB[t] ? LBL_CKB[t] : LANG === "ar" && LBL_CKB[t] ? (LBL_AR[t] || toAr(LBL_CKB[t])) : t)}</span>`, iconSize:[0,0]}); }
 const MINZ = {part:0, state:0, t1:6, t2:7.25, t3:8.25, mt:7.75};
 function syncLabels() {
   const z = map.getZoom();
