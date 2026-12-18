@@ -45,6 +45,7 @@ This rewrites `index.html` (the whole map in one file) and `downloads/kurdistan-
 4. **Translate.** Each record's id is `sha1("{date}|{place}|{actor}|{summary[:60]}")[:10]` (see `rid()` in `build.py`). Add translations in two new files in `source/records/tr/`:
    - `YYYY-MM-DD_ku_tr.json`: `{id: {place_ku, summary_ku, impact_ku, place_tr, summary_tr, impact_tr}}`, following `source/STYLE.md`.
    - `YYYY-MM-DD_ckb.json`: `{id: {place_ckb, summary_ckb, impact_ckb}}`, following `source/STYLE_CKB.md`.
+   - `YYYY-MM-DD_ar.json`: `{id: {place_ar, summary_ar, impact_ar}}`, following `source/STYLE_AR.md` (Arabic).
    The build lists any record missing a translation.
 5. **Build, check, commit.** Run the build. Confirm it reports every record translated in all languages. Then commit `source/`, `index.html` and `downloads/`.
 
@@ -68,5 +69,6 @@ This rewrites `index.html` (the whole map in one file) and `downloads/kurdistan-
 | `source/template.html` | The map's page, styles and code |
 | `source/acled_strikes.json` | ACLED weekly province totals (the dashed circles) |
 | `source/geo/`, `source/terrain/` | Base map and terrain shading |
-| `source/about_ckb.html`, `source/totals.html` | Sorani and English "About" text |
+| `source/about_ckb.html`, `source/about_ar.html`, `source/totals.html` | Sorani, Arabic and English "About" text |
+| `source/str_ar.json` | Arabic interface text |
 | `downloads/` | The dataset as CSV, rebuilt each time |
