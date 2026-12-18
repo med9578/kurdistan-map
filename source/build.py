@@ -59,7 +59,7 @@ for d in rows:
         if all(s.get("url") != e["url"] for s in d.get("sources", [])):
             d.setdefault("sources", []).append({"title": e["title"], "url": e["url"]})
 
-for lang in ("ku", "tr", "ckb"):
+for lang in ("ku", "tr", "ckb", "ar"):
     missing = [d["uid"] for d in rows if not d.get("summary_" + lang)]
     print(f"{lang}: {len(rows) - len(missing)}/{len(rows)} translated" + (f" (missing: {', '.join(missing[:10])})" if missing else ""))
 print("records:", len(rows), "newest:", max(d["date"] for d in rows))
@@ -72,6 +72,8 @@ t = read("template.html")
 t = t.replace("/*__LEAFLET_CSS__*/", read("leaflet.css"))
 t = t.replace("/*__TOTALS__*/", read("totals.html"))
 t = t.replace("<!--__ABOUT_CKB__-->", read("about_ckb.html"))
+t = t.replace("<!--__ABOUT_AR__-->", read("about_ar.html") if os.path.exists(os.path.join(SRC, "about_ar.html")) else "")
+t = t.replace("/*__STR_AR__*/{}", read("str_ar.json").strip() if os.path.exists(os.path.join(SRC, "str_ar.json")) else "{}")
 t = t.replace("/*__DATA__*/", json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 t = t.replace("/*__ACLED__*/", read("acled_strikes.json"))
 t = t.replace("/*__RELIEF_GRAY__*/", b64(os.path.join(SRC, "terrain", "relief_gray.jpg")))
@@ -95,22 +97,22 @@ out = os.path.join(ROOT, "downloads"); os.makedirs(out, exist_ok=True)
 border = {"Iraq": "Iraqi state", "Syria": "Syrian state", "Turkey": "Turkish state", "Iran": "Iranian state"}
 who = {"Iraq-PMF": "Iraqi state (PMF)", "US": "US", "Israel": "Israel", "US-Israel": "US and Israel", "Turkey": "Turkish state",
        "Iran": "Iranian state", "Syria": "Syrian state", "Iraq": "Iraqi state", "Other": "Other attacker (see summary)"}
-cols = ["id", "date", "period", "within_state_borders", "governorate", "place", "place_ku", "place_ckb", "place_tr", "lat", "lon",
+cols = ["id", "date", "period", "within_state_borders", "governorate", "place", "place_ku", "place_ckb", "place_tr", "place_ar", "lat", "lon",
         "precision", "record_type", "attacker", "type_or_category", "killed", "injured", "civilians_harmed", "unconfirmed", "layer",
-        "summary", "summary_ku", "summary_ckb", "summary_tr", "impact", "impact_ku", "impact_ckb", "impact_tr", "sources"]
+        "summary", "summary_ku", "summary_ckb", "summary_tr", "summary_ar", "impact", "impact_ku", "impact_ckb", "impact_tr", "impact_ar", "sources"]
 with open(os.path.join(out, "kurdistan-strike-map-records.csv"), "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=cols); w.writeheader()
     for d in sorted(rows, key=lambda d: d["date"]):
         eco = d["kind"] == "eco"
         w.writerow({"id": d["uid"], "date": d["date"], "period": d.get("period", ""), "within_state_borders": border.get(d["country"], d["country"]), "governorate": d.get("governorate", ""), "place": d["place"], "place_ku": d.get("place_ku", ""),
-            "place_ckb": d.get("place_ckb", ""), "place_tr": d.get("place_tr", ""), "lat": d["lat"], "lon": d["lon"],
+            "place_ckb": d.get("place_ckb", ""), "place_tr": d.get("place_tr", ""), "place_ar": d.get("place_ar", ""), "lat": d["lat"], "lon": d["lon"],
             "precision": d.get("precision", ""), "record_type": "ecocide" if eco else "attack", "attacker": who.get(d.get("actor", ""), d.get("actor", "")),
             "type_or_category": d.get("category", "") if eco else d.get("type", ""),
             "killed": "" if d.get("killed") is None else d["killed"], "injured": "" if d.get("injured") is None else d["injured"],
             "civilians_harmed": "" if eco else {True: "yes", False: "no"}.get(d.get("civilian"), "unclear"),
             "unconfirmed": "yes" if d.get("unconfirmed") else "",
             "layer": "history (before 2017)" if d.get("layer") == "history" else "",
-            "summary": d["summary"], "summary_ku": d.get("summary_ku", ""), "summary_ckb": d.get("summary_ckb", ""), "summary_tr": d.get("summary_tr", ""),
-            "impact": d.get("impact") or "", "impact_ku": d.get("impact_ku", ""), "impact_ckb": d.get("impact_ckb", ""), "impact_tr": d.get("impact_tr", ""),
+            "summary": d["summary"], "summary_ku": d.get("summary_ku", ""), "summary_ckb": d.get("summary_ckb", ""), "summary_tr": d.get("summary_tr", ""), "summary_ar": d.get("summary_ar", ""),
+            "impact": d.get("impact") or "", "impact_ku": d.get("impact_ku", ""), "impact_ckb": d.get("impact_ckb", ""), "impact_tr": d.get("impact_tr", ""), "impact_ar": d.get("impact_ar", ""),
             "sources": " | ".join(f'{s.get("title", "")} <{s.get("url", "")}>' for s in d.get("sources", []))})
 print("downloads/kurdistan-strike-map-records.csv written")
