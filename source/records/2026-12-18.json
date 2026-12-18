@@ -1,0 +1,581 @@
+[
+  {
+    "record": "attack",
+    "date": "2026-12-11",
+    "actor": "Iran",
+    "type": "raid",
+    "place": "Tehran",
+    "governorate": "Tehran",
+    "country": "Iran",
+    "lat": 35.6892,
+    "lon": 51.389,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported that Iranian state security forces violently arrested Sajjad Moradpour, a Kurd from Awdenan (Abdanan) in Îlam (Ilam) province, in Tehran on 11 December and took him to an unknown location (the Kurdistan Human Rights Network gives the date as 13 December). Rights groups say at least 35 people have now been detained in connection with the recent protests in Awdenan.",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish citizen from Abdanan violently arrested in Tehran",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-13-18434"
+      },
+      {
+        "title": "Kurdpa: Kurdish citizen from Abdanan arrested in Tehran",
+        "url": "https://kurdpa.net/en/news/2026-12-13-61858"
+      },
+      {
+        "title": "Kurdistan Human Rights Network: Security forces arrest Kurdish man in Tehran",
+        "url": "https://kurdistanhumanrights.org/en/news/2026/12/14/security-forces-arrest-kurdish-man-in-tehran"
+      },
+      {
+        "title": "Mezopotamya Agency: Abdanan protests arrest in Tehran",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/332078"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-12",
+    "actor": "Iran",
+    "type": "killing",
+    "place": "Rawansar (Ravansar), Kirmaşan (Kermanshah)",
+    "governorate": "Kermanshah",
+    "country": "Iran",
+    "lat": 34.7157,
+    "lon": 46.6531,
+    "precision": "approximate",
+    "killed": 1,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported that Arman Bahrami, a 27-year-old Kurdish Yarsan conscript from Qaleh Zanjir village, was shot dead while doing compulsory military service in Rawansar (Ravansar) on 12 December. The accounts differ on the circumstances, which are not independently confirmed: Hengaw says the commander of the Hasanabad police station shot him twice in the back of the head after an argument; Kurdpa says he was shot in the forehead at the 'Imam Hassan' barracks and that officials first claimed suicide, which his family rejects.",
+    "sources": [
+      {
+        "title": "Hengaw: Yarsan conscript shot dead by police commander in Ravansar",
+        "url": "https://hengaw.org/en/content/news-state_killing-2026-12-13-18435"
+      },
+      {
+        "title": "Kurdpa (Sorani): Arman Bahrami killed at barracks in Rawansar",
+        "url": "https://kurdpa.net/news/2026-12-14-61868"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-12",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Bokan (Bukan)",
+    "governorate": "West Azerbaijan",
+    "country": "Iran",
+    "lat": 36.521,
+    "lon": 46.2089,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported that Iranian Intelligence Ministry forces arrested Kurdish karate champion Hawre Nemati, 26, at his gym in Bokan (Bukan) on 12 December. He was released on 13 December on bail of 1 billion toman, but his phone was kept, and on 14 December his Instagram account was used to post state imagery.",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish karate champion arrested in Bukan",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-14-18440"
+      },
+      {
+        "title": "Kurdpa: Karate champion Hawre Nemati arrested in Bukan",
+        "url": "https://kurdpa.net/en/news/2026-12-14-61865"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Mehabad (Mahabad) Central Prison, Mehabad (Mahabad)",
+    "governorate": "West Azerbaijan",
+    "country": "Iran",
+    "lat": 36.7631,
+    "lon": 45.7222,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported that Saman Ghorbani, 29, from Yaltmar village near Mehabad (Mahabad), was arrested on 13 December and taken to Mehabad prison to serve an eight-year sentence imposed by the Islamic Republic's courts for membership of the Kurdistan Democratic Party of Iran (PDKI).",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish man taken to Mahabad prison to serve eight-year sentence",
+        "url": "https://hengaw.org/en/content/news-sentences-2026-12-13-18432"
+      },
+      {
+        "title": "Kurdpa: Saman Ghorbani arrested to serve eight-year sentence",
+        "url": "https://kurdpa.net/en/news/2026-12-13-61860"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Mullah Jami Square, Mehabad (Mahabad)",
+    "governorate": "West Azerbaijan",
+    "country": "Iran",
+    "lat": 36.765,
+    "lon": 45.722,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw reported that Iranian Intelligence forces raided the workplace of Aso (Ebrahim) Mohammadi on Mullah Jami Square in Mehabad (Mahabad) on 13 December, arrested him and took him to an Intelligence detention centre in Ûrmiye (Urmia), seizing his equipment and car.",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish citizen arrested in Mahabad",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-17-18468"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Iran",
+    "type": "raid",
+    "place": "Dehloran, Îlam (Ilam)",
+    "governorate": "Ilam",
+    "country": "Iran",
+    "lat": 32.6941,
+    "lon": 47.2679,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 1,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw reported that Iranian state security forces arrested Hossein Zeinivand on his way to work in Dehloran on 13 December and beat him during the arrest.",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish citizen beaten and arrested in Dehloran",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-17-18465"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-15",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Xan Parî (Khan Pari) village, Kerzan (Karzan), Sîrwan (Sirvan), Îlam (Ilam)",
+    "governorate": "Ilam",
+    "country": "Iran",
+    "lat": 33.57,
+    "lon": 46.82,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw, Kurdpa and the Kurdistan Human Rights Network reported that Iranian state security forces arrested Kurdish environmental activist Mahmoud-Ali Mohammadnezhad, 46, in his village (Hengaw and KHRN say 15 December and that force was used; Kurdpa says 14 December). He had campaigned against seismic oil-exploration tests that dried out more than 4,000 oak trees in the area. He was taken to the quarantine ward of Îlam prison and his detention was extended by 20 days.",
+    "sources": [
+      {
+        "title": "Hengaw: Environmental activist arrested in Sirvan",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-17-18462"
+      },
+      {
+        "title": "Kurdpa: Environmental activist Mahmoud-Ali Mohammadnezhad arrested",
+        "url": "https://kurdpa.net/en/news/2026-12-17-61890"
+      },
+      {
+        "title": "Kurdistan Human Rights Network: Kurdish civil rights activist's whereabouts remain unknown",
+        "url": "https://kurdistanhumanrights.org/en/news/2026/12/17/kurdish-civil-rights-activists-whereabouts-remain-unknown"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-16",
+    "actor": "Iran",
+    "type": "raid",
+    "place": "Sarableh, Îlam (Ilam)",
+    "governorate": "Ilam",
+    "country": "Iran",
+    "lat": 33.7676,
+    "lon": 46.5653,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 1,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported that Iranian state security forces arrested Mahan Jamaati in Sarableh on 16 December and beat him severely; another young man from the town, Mohammadreza Arabi, 21, had been arrested on 15 December. Both were taken to unknown locations.",
+    "sources": [
+      {
+        "title": "Hengaw: Two young Kurds arrested in Sarableh",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-18-18470"
+      },
+      {
+        "title": "Kurdpa: Arrests in Sarableh",
+        "url": "https://kurdpa.net/en/news/2026-12-18-61892"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-16",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Bokan (Bukan) prison, Bokan (Bukan)",
+    "governorate": "West Azerbaijan",
+    "country": "Iran",
+    "lat": 36.521,
+    "lon": 46.2089,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Kurdpa reported that three Kurdish brothers, Naser, Mousa and Hamzeh Yadyar, were taken to Bokan (Bukan) prison on 16 December to serve eight-month sentences each, imposed by the Islamic Republic's courts for 'propaganda in favour of a Kurdish party'.",
+    "sources": [
+      {
+        "title": "Kurdpa: Three brothers jailed in Bukan",
+        "url": "https://kurdpa.net/en/news/2026-12-16-61874"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-16",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Ûrmiye (Urmia) Central Prison, Ûrmiye (Urmia)",
+    "governorate": "West Azerbaijan",
+    "country": "Iran",
+    "lat": 37.5527,
+    "lon": 45.0761,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "The Kurdistan Human Rights Network and Hengaw reported on 16–17 December that Arsalan Naqshi and Saeed Gholizadeh, Kurds from Çaldiran (Chaldoran), had been jailed in Ûrmiye (Urmia) Central Prison to serve five-year sentences each for alleged PKK membership. The exact date they were taken in is not given; the date shown is the date of the first report.",
+    "sources": [
+      {
+        "title": "Hengaw: Two Kurdish men jailed in Urmia",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-17-18459"
+      },
+      {
+        "title": "Kurdistan Human Rights Network: Two Kurdish men sent to prison to serve five-year sentences",
+        "url": "https://kurdistanhumanrights.org/en/news/2026/12/16/two-kurdish-men-sent-to-prison-to-serve-five-year-sentences"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-05",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Îlam (Ilam) Central Prison, Îlam (Ilam)",
+    "governorate": "Ilam",
+    "country": "Iran",
+    "lat": 33.6374,
+    "lon": 46.4227,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "Hengaw and Kurdpa reported on 17 December that Farshad Ayeni, 33, from Dehloran, was taken to Îlam (Ilam) Central Prison on 5 December to serve a sentence of three years, six months and one day, although he had been approved for release under electronic monitoring.",
+    "sources": [
+      {
+        "title": "Hengaw: Kurdish man from Dehloran jailed in Ilam",
+        "url": "https://hengaw.org/en/content/news-detention-2026-12-17-18466"
+      },
+      {
+        "title": "Kurdpa: Farshad Ayeni jailed in Ilam",
+        "url": "https://kurdpa.net/en/news/2026-12-17-61885"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-10",
+    "actor": "Iran",
+    "type": "arrest",
+    "place": "Qalaji village, Cwanro (Javanrud), Kirmaşan (Kermanshah)",
+    "governorate": "Kermanshah",
+    "country": "Iran",
+    "lat": 34.8,
+    "lon": 46.49,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": true,
+    "impact": null,
+    "summary": "The Kurdistan Human Rights Network and ANF reported on 17 December that Iranian Intelligence forces had arrested Mobin Kurdpour at his family home in Qalaji village about a week earlier, and that his whereabouts remained unknown. The exact date of the arrest is not given; the date shown is approximate.",
+    "sources": [
+      {
+        "title": "Kurdistan Human Rights Network: Kurdish man's whereabouts unknown a week after arrest in Javanrud",
+        "url": "https://kurdistanhumanrights.org/en/news/2026/12/17/kurdish-mans-whereabouts-unknown-a-week-after-arrest-in-javanrud"
+      },
+      {
+        "title": "ANF: Kurdish man's whereabouts unknown a week after arrest in Javanrud",
+        "url": "https://english.anf-news.com/kurdistan/kurdish-man-s-whereabouts-unknown-a-week-after-arrest-in-javanrud-88689"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Iran",
+    "type": "drone",
+    "place": "PDKI camp near Girdeçal (Grdachal), Hewlêr (Erbil)",
+    "governorate": "Erbil",
+    "country": "Iraq",
+    "lat": 36.28,
+    "lon": 43.98,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 0,
+    "civilian": true,
+    "impact": null,
+    "summary": "Rudaw, ANF and Mezopotamya Agency reported that at about 05:49 on 13 December a one-way attack drone hit a house in a civilian camp of the Kurdistan Democratic Party of Iran (PDKI) near Girdeçal (Grdachal), north-west of Hewlêr (Erbil); no one was hurt. The PDKI said it was an Iranian Hadid-110 drone and the fourth such attack on its camps this month; Rudaw said the attacker had not been officially confirmed.",
+    "sources": [
+      {
+        "title": "Rudaw: Drone strikes Kurdish Iranian opposition camp near Erbil",
+        "url": "https://rudaw.net/english/categories/kurdistan/1080577/drone-strikes-kurdish-iranian-opposition-camp-near-erbil-sources"
+      },
+      {
+        "title": "ANF: Drone attack targets civilian camp near Hewlêr",
+        "url": "https://english.anf-news.com/kurdistan/drone-attack-targets-civilian-camp-near-hewler-88626"
+      },
+      {
+        "title": "Mezopotamya Agency: Drone attack on PDKI camp near Hewlêr",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/331871"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-15",
+    "actor": "Syria",
+    "type": "language ban",
+    "place": "Hesekê (Al-Hasakah) Education Directorate, Hesekê (Al-Hasakah)",
+    "governorate": "Al-Hasakah",
+    "country": "Syria",
+    "lat": 36.5003,
+    "lon": 40.7469,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": null,
+    "impact": null,
+    "summary": "Hawar News and Mezopotamya Agency reported that the exams department of the Syrian transitional government's education directorate in Hesekê (Al-Hasakah) removed Kurdish from preparatory and secondary school certificates, and that students were told to exchange their trilingual (Arabic, Kurdish, Syriac) certificates for Arabic-only ones.",
+    "sources": [
+      {
+        "title": "Hawar News: Transitional government removes Kurdish from students' certificates in Jazira",
+        "url": "https://hawarnews.com/en/transitional-govt-removes-kurdish-from-students-certificates-in-jazira"
+      },
+      {
+        "title": "Mezopotamya Agency: Kurdish removed from school certificates in Hesekê",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/332054"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-18",
+    "actor": "Syria",
+    "type": "language ban",
+    "place": "Qamişlo (Qamishli) airport, Qamişlo (Qamishli)",
+    "governorate": "Al-Hasakah",
+    "country": "Syria",
+    "lat": 37.0213,
+    "lon": 41.1914,
+    "precision": "exact",
+    "killed": 0,
+    "injured": null,
+    "civilian": null,
+    "impact": null,
+    "summary": "Hawar News and Mezopotamya Agency reported that as Qamişlo (Qamishli) airport prepares to reopen under the Syrian transitional government, its new signs are in Arabic and English only, with Kurdish left out, and that staff nominated by the Autonomous Administration were rejected.",
+    "sources": [
+      {
+        "title": "Hawar News: Qamishlo airport nears opening as Kurdish language disappears from signs",
+        "url": "https://hawarnews.com/en/qamishlo-airport-nears-opening-as-kurdish-language-disappears-from-signs"
+      },
+      {
+        "title": "Mezopotamya Agency (English): Kurdish left off Qamishlo airport signs",
+        "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/332320"
+      },
+      {
+        "title": "Mezopotamya Agency: Kurdish left off Qamişlo airport signs",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/332315"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-16",
+    "actor": "Other",
+    "type": "mob attack",
+    "place": "Tirtêb (Terteb) village, south of Qamişlo (Qamishli)",
+    "governorate": "Al-Hasakah",
+    "country": "Syria",
+    "lat": 36.98,
+    "lon": 41.23,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 0,
+    "civilian": false,
+    "impact": null,
+    "summary": "ANF reported that unidentified gunmen fired from long range at a military point of the Qamişlo Brigade near Tirtêb (Terteb) village, south of Qamişlo (Qamishli), on 16 December. No casualties were reported and the attackers were not identified.",
+    "sources": [
+      {
+        "title": "ANF (Turkish): Qamişlo Tugayı'nın askeri noktasına saldırı",
+        "url": "https://anf-news.com/rojava-surIye/qamislo-tugayi-nin-askeri-noktasina-saldiri-236630"
+      },
+      {
+        "title": "ANF (Kurmanji): Êrişî nuqteya leşkerî ya Tugaya Qamişloyê kirin",
+        "url": "https://kurmanci.anf-news.com/rojava-sUriye/Erisi-nuqteya-leskeri-ya-tugaya-qamisloye-kirin-219640"
+      }
+    ]
+  },
+  {
+    "record": "ecocide",
+    "date": "2026-12-18",
+    "actor": "Turkey",
+    "category": "land",
+    "place": "Êlih (Batman)",
+    "governorate": "Batman",
+    "country": "Turkey",
+    "lat": 37.8812,
+    "lon": 41.1351,
+    "precision": "approximate",
+    "killed": null,
+    "injured": null,
+    "civilian": null,
+    "impact": "11,702 ha licensed for oil exploration",
+    "summary": "Mezopotamya Agency reported that the Turkish state's General Directorate of Mining and Petroleum Affairs (MAPEG) granted the state oil company TPAO a five-year oil exploration licence covering 11,702 hectares in Êlih (Batman), published in the Official Gazette on 18 December.",
+    "sources": [
+      {
+        "title": "Mezopotamya Agency: TPAO granted new oil exploration licence in Êlih",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/332305"
+      }
+    ]
+  },
+  {
+    "record": "ecocide",
+    "date": "2026-12-14",
+    "actor": "Turkey",
+    "category": "deforestation",
+    "place": "Eskar and Beyrok neighbourhoods, Dorşîn mountain, Pasûr (Kulp), Amed (Diyarbakır)",
+    "governorate": "Diyarbakır",
+    "country": "Turkey",
+    "lat": 38.55,
+    "lon": 41.05,
+    "precision": "approximate",
+    "killed": null,
+    "injured": null,
+    "civilian": null,
+    "impact": "1,918,887 trees approved for felling in two years across six provinces",
+    "summary": "Mezopotamya Agency reported on 14 December that tree felling on Dorşîn mountain in the Eskar and Beyrok neighbourhoods of Pasûr (Kulp) has continued for more than a year under the supervision of Turkish soldiers and village guards, and that Turkish state forestry directorates approved the felling of 1,918,887 trees over two years across Amed (Diyarbakır), Dêrsim (Tunceli), Çewlîg (Bingöl), Mûş (Muş), Bedlîs (Bitlis) and Semsûr (Adıyaman).",
+    "sources": [
+      {
+        "title": "Mezopotamya Agency: Analysis of tree felling in Kurdistan's forests",
+        "url": "https://mezopotamyaajansi.com/ANALIZ/content/view/331908"
+      }
+    ]
+  },
+  {
+    "record": "ecocide",
+    "date": "2026-12-16",
+    "actor": "Other",
+    "category": "land",
+    "place": "Meleqer village, Giyadîn (Diyadin), Agirî (Ağrı)",
+    "governorate": "Ağrı",
+    "country": "Turkey",
+    "lat": 39.5,
+    "lon": 43.6,
+    "precision": "approximate",
+    "killed": null,
+    "injured": null,
+    "civilian": null,
+    "impact": "soil arsenic 553 mg/kg, 12–13 times the limit",
+    "summary": "Mezopotamya Agency reported on 16 December that soil tests near the Türk Altın (formerly Koza) gold mine at Meleqer village in Giyadîn (Diyadin) found arsenic at 553 mg/kg, 12 to 13 times the legal limit.",
+    "sources": [
+      {
+        "title": "Mezopotamya Agency: Arsenic levels in Meleqer soil far above the limit",
+        "url": "https://mezopotamyaajansi.com/EKOLOJI/content/view/332089"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Turkey",
+    "type": "raid",
+    "place": "Arzoxlî (Kervanpınar) village pasture, Sûr, Amed (Diyarbakır)",
+    "governorate": "Diyarbakır",
+    "country": "Turkey",
+    "lat": 37.88,
+    "lon": 40.33,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 1,
+    "civilian": true,
+    "impact": null,
+    "summary": "ANF reported that on 13 December, the 54th day of their vigil against the ZENKAR-1 solar power project planned on their pasture, Turkish state soldiers blocked women from Arzoxlî marching on the site, and a soldier kicked one woman, Yoldaş Eren, in the leg and neck.",
+    "sources": [
+      {
+        "title": "ANF: Soldiers use violence against women resisting solar power project in Arzoxlî",
+        "url": "https://english.anf-news.com/ecology/soldiers-use-violence-against-women-resisting-solar-power-project-in-arzoxli-88631"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-15",
+    "actor": "Turkey",
+    "type": "custody death",
+    "place": "Çorum L-type closed prison, Çorum",
+    "governorate": "Çorum",
+    "country": "Turkey",
+    "lat": 40.5506,
+    "lon": 34.9556,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": 1,
+    "civilian": true,
+    "impact": null,
+    "unconfirmed": true,
+    "summary": "Mezopotamya Agency reported on 15 December that Kurdish prisoner Sami Geylani told his family in Wan (Van) by phone that about ten guards had attacked him in Çorum L-type prison. The account comes only from his phone call relayed by his family and has not been independently confirmed; the date of the attack is not given, so the date shown is the date of the report.",
+    "sources": [
+      {
+        "title": "Mezopotamya Agency: Prisoner Sami Geylani says guards attacked him in Çorum prison",
+        "url": "https://mezopotamyaajansi.com/GUNCEL/content/view/332067"
+      }
+    ]
+  },
+  {
+    "record": "attack",
+    "date": "2026-12-13",
+    "actor": "Other",
+    "type": "language ban",
+    "place": "Union of Turkish Bar Associations general assembly, Enqere (Ankara)",
+    "governorate": "Ankara",
+    "country": "Turkey",
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "precision": "approximate",
+    "killed": 0,
+    "injured": null,
+    "civilian": null,
+    "impact": null,
+    "summary": "Bianet reported that at the 39th General Assembly of the Union of Turkish Bar Associations, held on the weekend of 12–13 December, delegates shouted down Mêrdîn (Mardin) Bar Association president Ahmet Duyan when he greeted the assembly in several languages, including Kurdish, Arabic and Syriac; the session was suspended for ten minutes. The venue is not given, so the pin is approximate.",
+    "sources": [
+      {
+        "title": "Bianet: Mardin bar head faces harassment over multilingual greeting at lawyers' congress",
+        "url": "https://bianet.org/haber/mardin-bar-head-faces-harassment-over-multilingual-greeting-at-lawyers-congress-326398"
+      }
+    ]
+  }
+]
