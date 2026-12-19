@@ -258,7 +258,7 @@ p.sec{font-size:12.5px;color:var(--muted);margin:0}
 /* language: one button, a sheet with the four choices */
 .langbtn{position:absolute;z-index:900;top:calc(12px + env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));height:48px;display:flex;align-items:center;gap:8px;padding:0 16px 0 13px;border-radius:16px;color:var(--ink);font-family:var(--display);font-weight:700;font-size:14.5px}
 .langbtn .hi{width:21px;height:21px}
-#langCur:lang(ckb),#langCur:lang(ar),.lopt[lang="ckb"] b,.lopt[lang="ar"] b{font-family:"Noto Kufi Arabic",var(--sans)}
+#langCur:lang(ckb),#langCur:lang(ar),#langCur:lang(fa),.lopt[lang="ckb"] b,.lopt[lang="ar"] b,.lopt[lang="fa"] b{font-family:"Noto Kufi Arabic",var(--sans)}
 #paneLang{flex:none}
 .lopt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:16px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:start}
 .lopt span{display:flex;flex-direction:column;gap:2px}
@@ -391,7 +391,7 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
   .leaflet-control-zoom,.leaflet-bottom.leaflet-left,.leaflet-control-attribution{display:none}
 }
 /* Sorani: Arabic script, right to left; letter-spacing would break the joined letters */
-:root[lang="ckb"],:root[lang="ar"]{--display:"Noto Kufi Arabic",system-ui,sans-serif;--sans:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
+:root[lang="ckb"],:root[lang="ar"],:root[lang="fa"]{--display:"Noto Kufi Arabic",system-ui,sans-serif;--sans:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
 [dir="rtl"] body{line-height:1.75}
 [dir="rtl"] .detail p,[dir="rtl"] .intro p,[dir="rtl"] .about p,[dir="rtl"] .about li{line-height:1.95}
 [dir="rtl"] .detail h2,[dir="rtl"] .intro h2,[dir="rtl"] .about h2,[dir="rtl"] .sh h2{line-height:1.45}
@@ -454,7 +454,7 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
       <div class="seg" role="tablist"><button data-ytab="now" role="tab"></button><button data-ytab="hist" role="tab"></button></div>
       <div id="yrows"></div>
     </div>
-    <div class="pane" id="paneLang" hidden><button class="lopt" data-lang="ckb" lang="ckb" dir='rtl'><span><b>کوردی</b><small>سۆرانی</small></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="ku" lang="ku" dir='ltr'><span><b>Kurdî</b><small>Kurmancî</small></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="ar" lang="ar" dir='rtl'><span><b>العربية</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="tr" lang="tr"><span><b>Türkçe</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="en" lang="en"><span><b>English</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button></div>
+    <div class="pane" id="paneLang" hidden><button class="lopt" data-lang="ckb" lang="ckb" dir='rtl'><span><b>کوردی</b><small>سۆرانی</small></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="ku" lang="ku" dir='ltr'><span><b>Kurdî</b><small>Kurmancî</small></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="ar" lang="ar" dir='rtl'><span><b>العربية</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="fa" lang="fa" dir='rtl'><span><b>فارسی</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="tr" lang="tr"><span><b>Türkçe</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button><button class="lopt" data-lang="en" lang="en"><span><b>English</b></span><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></button></div>
   </section>
 
   <button class="menubtn glass" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menu" data-tl="menu"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg></button>
@@ -533,6 +533,7 @@ dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
       </div>
       <!--__ABOUT_CKB__-->
       <!--__ABOUT_AR__-->
+      <!--__ABOUT_FA__-->
       <div id="aboutTR" lang="tr" hidden>
       <p>Kürdistan, dört devletin sınırlarıyla bölünmüş tek bir ülkedir. Bu harita, bu devletlerin (Türkiye, İran, Irak ve Suriye) ve ABD ile İsrail güçlerinin Kürdistan'a yönelik saldırılarını kaydediyor: SİHA saldırıları, hava saldırıları, topçu atışları, füzeler, kara saldırıları ve sınırda kolberlerin vurulması. Tarihsel katman, 1925'te Amed'deki bastırmadan Enfal'e ve Helebce'ye kadar daha önceki vahşetleri ekliyor. Harita ayrıca bu saldırılarla birlikte gelen Kürt topraklarının ve sularının yakılmasını, kesilmesini, barajlarla boğulmasını ve zehirlenmesini de kaydediyor.</p>
       <h3>Dil nasıl kullanılıyor</h3>
@@ -787,7 +788,19 @@ Object.assign(STR.ckb, {"parts": "بەپێی سنووری دەوڵەتان", "pa
 Object.assign(STR.tr, {"parts": "Devlet sınırlarına göre", "part": "Kürdistan"});
 Object.assign(STR.en, {"parts": "By state borders", "part": "Kurdistan"});
 STR.ar = /*__STR_AR__*/{};
+STR.fa = /*__STR_FA__*/{};
 /* Sorani names for governorates and map labels */
+const GOV_FA = {Duhok:"دهوک", Erbil:"هولیر (اربیل)", Sulaymaniyah:"سلیمانی", "Al Sulaymaniyah":"سلیمانی", Kirkuk:"کرکوک", Nineveh:"نینوا", Hasakah:"حسکه", "Al Hasakeh":"جزیره (حسکه)", Aleppo:"حلب", Raqqa:"رقه", "Deir ez-Zor":"دیرالزور", Kurdistan:"سنه (استان کردستان)", Kermanshah:"کرماشان (کرمانشاه)", "West Azerbaijan":"ورمی (آذربایجان غربی)", Ilam:"ایلام", Hakkari:"جولمرگ (هکاری)", Sirnak:"شرنخ (شیرناک)", Van:"وان", Diyarbakir:"آمد (دیاربکر)", Mardin:"ماردین", Batman:"ایله (باتمان)", Siirt:"سیرت", Bitlis:"بدلیس", Mus:"موش", Tunceli:"درسیم (تونجلی)", Bingol:"چولیگ (بینگول)", Agri:"آگری"};
+const LBL_FA = {KURDISTAN:"کردستان", "Hewlêr":"هولیر", Duhok:"دهوک", "Silêmanî":"سلیمانی", "Kerkûk":"کرکوک", "Mûsil":"موصل",
+  "Qamişlo":"قامشلو", "Kobanî":"کوبانی", "Hesekê":"حسکه", Amed:"آمد", Wan:"وان", Mehabad:"مهاباد", Sine:"سنه", "Kirmaşan":"کرماشان", "Ûrmiye":"ورمی", Heleb:"حلب",
+  Reqa:"رقه", Riha:"رها", "Meletî":"ملطیه", Erzerom:"ارزروم", "Zaxo":"زاخو", "Şengal":"شنگال", "Mexmûr":"مخمور", Helebce:"حلبچه", Koye:"کویه", Soran:"سوران", Ranya:"رانیه",
+  Qeladize:"قلادزه", "Amêdî":"آمیدی", "Akrê":"آکره", Kelar:"کلار", "Xaneqîn":"خانقین", "Efrîn":"عفرین", Minbic:"منبج", "Dêrik":"دیریک", "Amûdê":"عامودا", "Serêkaniyê":"سری‌کانیه",
+  "Girê Spî":"گری‌سپی", "Colemêrg":"جولمرگ", "Şirnex":"شرنخ", "Cizîr":"جزیر", "Nisêbîn":"نصیبین", "Mêrdîn":"ماردین", "Êlih":"ایله", "Sêrt":"سیرت", "Bedlîs":"بدلیس", "Mûş":"موش",
+  "Çewlîg":"چولیگ", Dersim:"درسیم", "Xarpêt":"خارپیت", "Semsûr":"سمسور", "Agirî":"آگری", Gever:"گور", Bane:"بانه", "Merîwan":"مریوان", Seqiz:"سقز", Bokan:"بوکان",
+  "Serdeşt":"سردشت", "Pîranşar":"پیرانشار", "Şino":"شنو", Pawe:"پاوه", Xoy:"خوی", "Qesrê Şîrîn":"قصر شیرین", "Penciwên":"پنجوین", "Sîdekan":"سیدکان", "Batîfa":"باطوفه",
+  "Kanî Masî":"کانی ماسی", "Çemçemal":"چمچمال", Dukan:"دوکان", Seyidsadiq:"سید صادق", "Til Temir":"تل تمر", "Dirbêsiyê":"درباسیه", "Ain Îsa":"عین عیسی", "Til Rifet":"تل رفعت",
+  "Hacî Omeran":"حاج عمران", "Çelê":"چله", "Şemzînan":"شمزینان", Qilaban:"قلابان", "Silopî":"سیلوپی", "Heskîf":"حسنکیف",
+  "Çiyayê Qendîl":"کوه قندیل", "Çiyayê Cûdî":"کوه جودی", "Çiyayê Gare":"کوه گاره", "Çiyayê Şengalê":"کوه شنگال"};
 const GOV_AR = {Duhok:"دهوك", Erbil:"هولير (أربيل)", Sulaymaniyah:"السليمانية", "Al Sulaymaniyah":"السليمانية", Kirkuk:"كركوك", Nineveh:"نينوى", Hasakah:"الحسكة", "Al Hasakeh":"الجزيرة (الحسكة)", Aleppo:"حلب", Raqqa:"الرقة", "Deir ez-Zor":"دير الزور", Kurdistan:"سنه (محافظة كردستان)", Kermanshah:"كرماشان (كرمانشاه)", "West Azerbaijan":"أورمية (أذربيجان الغربية)", Ilam:"إيلام", Hakkari:"جولمرك (هكاري)", Sirnak:"شرناخ", Van:"وان", Diyarbakir:"آمد (ديار بكر)", Mardin:"ماردين", Batman:"إيله (باطمان)", Siirt:"سيرت", Bitlis:"بدليس", Mus:"موش", Tunceli:"ديرسم (تونجلي)", Bingol:"جوليك (بينغول)", Agri:"آغري"};
 const GOV_CKB = {Duhok:"دهۆک", Erbil:"هەولێر", Sulaymaniyah:"سلێمانی", "Al Sulaymaniyah":"سلێمانی", Kirkuk:"کەرکووک", Nineveh:"نەینەوا", Hasakah:"حەسەکە", "Al Hasakeh":"جزیرە (حەسەکە)", Aleppo:"حەلەب", Raqqa:"ڕەققە", "Deir ez-Zor":"دێرەزوور", Kurdistan:"سنە (کوردستان)", Kermanshah:"کرماشان", "West Azerbaijan":"ورمێ", Ilam:"ئیلام", Hakkari:"جۆلەمێرگ", Sirnak:"شرناخ", Van:"وان", Diyarbakir:"ئامەد", Mardin:"ماردین", Batman:"ئێلح", Siirt:"سێرت", Bitlis:"بەدلیس", Mus:"مووش", Tunceli:"دێرسم", Bingol:"چەولیگ", Agri:"ئاگری"};
 const LBL_AR = {KURDISTAN:"كردستان", "Hewlêr":"هولير", Duhok:"دهوك", "Silêmanî":"السليمانية", "Kerkûk":"كركوك", "Mûsil":"الموصل",
@@ -812,15 +825,15 @@ const LBL_CKB = {KURDISTAN:"کوردستان", "Hewlêr":"هەولێر", Duhok:"
   "Çiyayê Qendîl":"چیای قەندیل", "Çiyayê Cûdî":"چیای جوودی", "Çiyayê Gare":"چیای گارە", "Çiyayê Şengalê":"چیای شنگال"};
 /* Arabic: Kurdish names in standard Arabic letters, derived from the Sorani spellings */
 const toAr = s => s && s.replace(/ێ/g,"ي").replace(/ی/g,"ي").replace(/ۆ/g,"و").replace(/ڵ/g,"ل").replace(/ڕ/g,"ر").replace(/ە(?=[\u0600-\u06FF])/g,"").replace(/ە/g,"ه").replace(/وو/g,"و").replace(/ڤ/g,"ف").replace(/پ/g,"ب").replace(/چ/g,"ج").replace(/گ/g,"ك").replace(/ک/g,"ك").replace(/ژ/g,"ج");
-const RTL = () => LANG === "ckb" || LANG === "ar";
-const govName = g => LANG === "ckb" ? GOV_CKB[g] || g : LANG === "ar" ? (GOV_AR[g] || (GOV_CKB[g] ? toAr(GOV_CKB[g]) : g)) : KU[g] || ADM_KU[g] || g;
+const RTL = () => LANG === "ckb" || LANG === "ar" || LANG === "fa";
+const govName = g => LANG === "ckb" ? GOV_CKB[g] || g : LANG === "fa" ? (GOV_FA[g] || g) : LANG === "ar" ? (GOV_AR[g] || (GOV_CKB[g] ? toAr(GOV_CKB[g]) : g)) : KU[g] || ADM_KU[g] || g;
 const BACK = () => (RTL() ? "→ " : "← ") + T("back");
 
 let LANG = "ckb";
 { let l = null; try { l = localStorage.getItem("ksm-lang"); } catch (e) {}
-  if (l === "en" || l === "ku" || l === "tr" || l === "ckb" || l === "ar") LANG = l;
+  if (l === "en" || l === "ku" || l === "tr" || l === "ckb" || l === "ar" || l === "fa") LANG = l;
   else { const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "", nl = (navigator.language || "").toLowerCase();
-    LANG = /Baghdad|Tehran/.test(tz) ? "ckb" : /Istanbul|Damascus/.test(tz) ? "ku" : nl.startsWith("en") ? "en" : nl.startsWith("tr") ? "tr" : nl.startsWith("ar") ? "ar" : "ckb"; } }
+    LANG = /Baghdad|Tehran/.test(tz) ? "ckb" : /Istanbul|Damascus/.test(tz) ? "ku" : nl.startsWith("en") ? "en" : nl.startsWith("tr") ? "tr" : nl.startsWith("ar") ? "ar" : nl.startsWith("fa") ? "fa" : "ckb"; } }
 const loc = (d, f) => (LANG !== "en" && d[f + "_" + LANG]) || d[f];
 const T = k => STR[LANG][k] ?? STR.en[k] ?? k;
 function applyStatic() {
@@ -833,12 +846,13 @@ function applyStatic() {
   document.getElementById("q").placeholder = T("search");
   document.getElementById("map").setAttribute("aria-label", T("mapLabel"));
   document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === LANG));
-  document.getElementById("langCur").textContent = {ckb:"کوردی", ku:"Kurdî", ar:"العربية", tr:"Türkçe", en:"English"}[LANG];
+  document.getElementById("langCur").textContent = {ckb:"کوردی", ku:"Kurdî", ar:"العربية", fa:"فارسی", tr:"Türkçe", en:"English"}[LANG];
   document.getElementById("aboutTR").hidden = LANG !== "tr";
   document.getElementById("aboutKU").hidden = LANG !== "ku";
   document.getElementById("aboutEN").hidden = LANG !== "en";
   { const c = document.getElementById("aboutCKB"); if (c) c.hidden = LANG !== "ckb"; }
   { const c = document.getElementById("aboutAR"); if (c) c.hidden = LANG !== "ar"; }
+  { const c = document.getElementById("aboutFA"); if (c) c.hidden = LANG !== "fa"; }
   document.documentElement.dir = RTL() ? "rtl" : "ltr";
   const play = document.getElementById("play"); play.textContent = timer ? "■" : "▶"; play.setAttribute("aria-label", T(timer ? "stop" : "play"));
   if (typeof renderChips === "function") renderChips();
@@ -973,7 +987,7 @@ function sizeOf(d) {
 }
 /* dates as people say them */
 function fdate(d) {
-  if (d.period) return d.period.replace("present", {ku:"niha", ckb:"ئێستا", tr:"bugün", ar:"الآن"}[LANG] || "present");
+  if (d.period) return d.period.replace("present", {ku:"niha", ckb:"ئێستا", tr:"bugün", ar:"الآن", fa:"اکنون"}[LANG] || "present");
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d.date || ""); if (!m) return d.date || "";
   const day = +m[3], mon = T("months")[+m[2] - 1], y = m[1];
   return LANG === "ckb" ? `${day}ی ${mon}ی ${y}` : LANG === "en" ? `${day} ${mon} ${y}` : `${day} ${mon} ${y}`;
@@ -993,7 +1007,7 @@ function matches(d, ignoreYear) {
   if (state.month && (d.hist || mkey(d) > state.month)) return false;
   if (state.civ && d.civilian !== true) return false;
   if (state.q) {
-    const hay = [d.place, d.place_ku, d.place_tr, d.summary_ku, d.summary_tr, d.governorate, KU[d.governorate], GOV_CKB[d.governorate], d.place_ckb, d.summary_ckb, d.place_ar, d.summary_ar, PART[d.country]?.sub, d.summary, kindOf(d), d.impact, d.actor].join(" ").toLowerCase();
+    const hay = [d.place, d.place_ku, d.place_tr, d.summary_ku, d.summary_tr, d.governorate, KU[d.governorate], GOV_CKB[d.governorate], d.place_ckb, d.summary_ckb, d.place_ar, d.summary_ar, d.place_fa, d.summary_fa, PART[d.country]?.sub, d.summary, kindOf(d), d.impact, d.actor].join(" ").toLowerCase();
     if (!hay.includes(state.q)) return false;
   }
   return true;
@@ -1068,7 +1082,7 @@ const LABELS = [
 ];
 const lblMarkers = LABELS.map(([cls, t, lat, lon]) => ({cls, m:L.marker([lat, lon], {interactive:false, keyboard:false, zIndexOffset:-1000,
   icon:lblIcon(cls, t)}), t}));
-function lblIcon(cls, t) { return L.divIcon({className:"lbl " + cls, html:`<span>${esc(cls === "state" ? T(t) : LANG === "ckb" && LBL_CKB[t] ? LBL_CKB[t] : LANG === "ar" && LBL_CKB[t] ? (LBL_AR[t] || toAr(LBL_CKB[t])) : t)}</span>`, iconSize:[0,0]}); }
+function lblIcon(cls, t) { return L.divIcon({className:"lbl " + cls, html:`<span>${esc(cls === "state" ? T(t) : LANG === "ckb" && LBL_CKB[t] ? LBL_CKB[t] : LANG === "ar" && LBL_CKB[t] ? (LBL_AR[t] || toAr(LBL_CKB[t])) : LANG === "fa" && LBL_FA[t] ? LBL_FA[t] : t)}</span>`, iconSize:[0,0]}); }
 const MINZ = {part:0, state:0, t1:6, t2:7.25, t3:8.25, mt:7.75};
 function syncLabels() {
   const z = map.getZoom();
