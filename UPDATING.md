@@ -46,6 +46,7 @@ This rewrites `index.html` (the whole map in one file) and `downloads/kurdistan-
    - `YYYY-MM-DD_ku_tr.json`: `{id: {place_ku, summary_ku, impact_ku, place_tr, summary_tr, impact_tr}}`, following `source/STYLE.md`.
    - `YYYY-MM-DD_ckb.json`: `{id: {place_ckb, summary_ckb, impact_ckb}}`, following `source/STYLE_CKB.md`.
    - `YYYY-MM-DD_ar.json`: `{id: {place_ar, summary_ar, impact_ar}}`, following `source/STYLE_AR.md` (Arabic).
+   - `YYYY-MM-DD_fa.json`: `{id: {place_fa, summary_fa, impact_fa}}`, following `source/STYLE_FA.md` (Persian).
    The build lists any record missing a translation.
 5. **Build, check, commit.** Run the build. Confirm it reports every record translated in all languages. Then commit `source/`, `index.html` and `downloads/`.
 
@@ -69,6 +70,6 @@ This rewrites `index.html` (the whole map in one file) and `downloads/kurdistan-
 | `source/template.html` | The map's page, styles and code |
 | `source/acled_strikes.json` | ACLED weekly province totals (the dashed circles) |
 | `source/geo/`, `source/terrain/` | Base map and terrain shading |
-| `source/about_ckb.html`, `source/about_ar.html`, `source/totals.html` | Sorani, Arabic and English "About" text |
-| `source/str_ar.json` | Arabic interface text |
+| `source/about_ckb.html`, `source/about_ar.html`, `source/about_fa.html`, `source/totals.html` | Sorani, Arabic, Persian and English "About" text |
+| `source/str_ar.json`, `source/str_fa.json` | Arabic and Persian interface text |
 | `downloads/` | The dataset as CSV, rebuilt each time |
