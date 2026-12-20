@@ -1,0 +1,46 @@
+[
+{"record": "attack", "date": "2026-12-10", "actor": "Iran", "type": "raid",
+ "place": "Baharestan, Isfahan", "governorate": "Isfahan", "country": "Iran",
+ "lat": 32.49, "lon": 51.77, "precision": "approximate", "killed": null, "injured": null, "civilian": null, "impact": null,
+ "summary": "Hengaw and Kurdpa reported on 18 December that Iranian state security forces arrested Fathollah Moradivandan, a Kurd from Awdenan (Abdanan) living in Isfahan. Hengaw said Intelligence Department agents stormed his family home and detained him on 10 December, after searching the property and seizing his mobile phone the day before; Kurdpa gave the arrest date as 9 December in Baharestan, Isfahan. Hengaw said he was later moved to the security ward of Dastgerd Prison, held without a lawyer of his choice, phone calls or family visits; Kurdpa said his whereabouts were unknown. No charges were reported. First reported on 18 December.",
+ "sources": [{"title": "Hengaw: Kurdish man Fathollah Moradivandan held incommunicado in Isfahan", "url": "https://hengaw.org/en/content/news-detention-2026-12-18-18475"},
+             {"title": "Kurdpa: ئێسفەهان؛ ١٠ ڕۆژ دەسبەسەرکردن و ناڕوونیی چارەنووسی فەتحوڵڵا مورادی‌وەندان", "url": "https://kurdpa.net/news/2026-12-18-61909"}]},
+
+{"record": "attack", "date": "2026-12-17", "actor": "Other", "type": "mob attack",
+ "place": "Karşıyaka, İzmir", "governorate": "İzmir", "country": "Turkey",
+ "lat": 38.46, "lon": 27.11, "precision": "approximate", "killed": null, "injured": 1, "civilian": null, "impact": null,
+ "summary": "Mezopotamya Agency reported that T.B., who shares Kurdish-language content on social media, was beaten by a group of people in İzmir's Karşıyaka district on the night of 17 December because of those Kurdish posts, and called it a racist attack. A Tepecik Training and Research Hospital report recorded head trauma and bruised ribs and said T.B.'s life was at risk. The attackers were not named; DEM Party MP Burcugül Çubuk said the person who organised the attack through racist and rape threats on social media had been released.",
+ "sources": [{"title": "Mezopotamya Agency: Kürtçe paylaşım yapan T.B.'ye ırkçı saldırı ve gözaltı", "url": "https://mezopotamyaajansi.com/GENCLIK/content/view/332395"},
+             {"title": "Mezopotamya Agency: Assault victim detained after posting in Kurdish on social media", "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/332495"}]},
+
+{"record": "attack", "date": "2026-12-18", "actor": "Turkey", "type": "arrest",
+ "place": "Karşıyaka, İzmir", "governorate": "İzmir", "country": "Turkey",
+ "lat": 38.46, "lon": 27.11, "precision": "approximate", "killed": null, "injured": null, "civilian": null, "impact": null,
+ "summary": "Mezopotamya Agency reported on 18–19 December that Turkish police detained T.B., who shares Kurdish-language content on social media and had been beaten by a group in Karşıyaka on 17 December, on a charge of \"inciting the public to hatred and hostility\". T.B. was discharged from hospital before treatment was finished and summoned to give a statement; lawyers said T.B. was not fit to be questioned, and after their request for a hospital transfer was refused T.B. was taken into custody. The exact date of the detention was not given. The Lawyers for Freedom Association (ÖHD) İzmir branch called it unlawful and said T.B. still suffered severe dizziness, nausea and shortness of breath.",
+ "sources": [{"title": "Mezopotamya Agency: Kürtçe paylaşım yapan T.B.'ye ırkçı saldırı ve gözaltı", "url": "https://mezopotamyaajansi.com/GENCLIK/content/view/332395"},
+             {"title": "Mezopotamya Agency: Assault victim detained after posting in Kurdish on social media", "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/332495"}]},
+
+{"record": "attack", "date": "2026-12-18", "actor": "Syria", "type": "raid",
+ "place": "Cebanat area, Şêxmeqsûd (Sheikh Maqsoud) neighbourhood, Heleb (Aleppo)", "governorate": "Aleppo", "country": "Syria",
+ "lat": 36.23, "lon": 37.16, "precision": "approximate", "killed": null, "injured": null, "civilian": null, "impact": null,
+ "summary": "ANF and Mezopotamya Agency reported that after a fight between Kurdish young people and young men of the Begara (Bekare) tribe in the Cebanat area of Şêxmeqsûd (Sheikh Maqsoud), Heleb (Aleppo), Syrian state security forces detained only the Kurdish youths; witnesses and families said their whereabouts were unknown. Nûçe TV reported that General Security forces detained more than 12 Kurdish youths, beat them in front of their families and fired into the air, and that armed groups linked to the Bekare tribe had attacked the neighbourhood without the security forces stepping in. The exact number detained has not been confirmed by other sources.",
+ "sources": [{"title": "ANF: Kurdish young people detained in Sheikh Maqsoud", "url": "https://anfenglish.com/rojava-syria/kurdish-young-people-detained-in-sheikh-maqsoud-88706"},
+             {"title": "Mezopotamya Agency: Şêxmeqsûd'da provokasyon: Kürt gençleri gözaltına alındı", "url": "https://mezopotamyaajansi.com/GENCLIK/content/view/332382"},
+             {"title": "Nûçe TV: Li Taxa Şêxmeqsûd zêdetirî 12 xortên Kurd hatin girtin", "url": "https://nucetv.net/li-taxa-sexmeqsud-zedetiri-12-xorten-kurd-hatin-girtin"}]},
+
+{"record": "attack", "date": "2026-12-19", "actor": "Iran", "type": "arrest",
+ "place": "Sine (Sanandaj)", "governorate": "Kurdistan", "country": "Iran",
+ "lat": 35.31, "lon": 46.99, "precision": "approximate", "killed": null, "injured": null, "civilian": null, "impact": null,
+ "summary": "Hengaw, Kurdpa and Rudaw reported that on 19 December Branch 4 of the Kurdistan Province Court of Appeals notified Kurdish women's rights activist Leila Pashaei, 46, from Seqiz (Saqqez) and living in Sine (Sanandaj), of a 25-month prison sentence for \"establishing and leading an illegal women's organization\". Hengaw's sources said no such organisation exists. A lower court had sentenced her to three months over a 2025 International Women's Day gathering in Sine, but the Intelligence Ministry appealed for a harsher sentence; her co-defendant Baran Saedi was given five years earlier this month.",
+ "sources": [{"title": "Hengaw: Women's rights activist Leila Pashaei sentenced to 25 months in prison", "url": "https://hengaw.org/en/content/news-sentences-2026-12-19-18480"},
+             {"title": "Kurdpa: سنە؛ لەیلا پاشایی، چالاکی مافی ژنان، سزای ٢٥ مانگ بەندکرانی بەسەردا سەپێنرا", "url": "https://kurdpa.net/news/2026-12-19-61912"},
+             {"title": "Rudaw: Iran sentences Kurdish women's rights activist to over two years in prison", "url": "https://www.rudaw.net/english/categories/iran/1080682/iran-sentences-kurdish-women-s-rights-activist-to-over-two-years-in-prison"}]},
+
+{"record": "attack", "date": "2026-12-19", "actor": "Other", "type": "language ban",
+ "place": "Hezex (İdil) municipality building, Şirnex (Şırnak)", "governorate": "Şırnak", "country": "Turkey",
+ "lat": 37.34, "lon": 41.89, "precision": "exact", "killed": null, "injured": null, "civilian": null, "impact": null,
+ "summary": "Mezopotamya Agency and Nûçe TV reported on 19 December that the AKP-run municipality of Hezex (İdil), whose co-mayor Türkan Kayır was elected for the DEM Party and joined the ruling AKP in August 2026, removed the bilingual Kurdish–Turkish sign that had stood at the municipal building's entrance since 2014 and took down the large Kurdish inscription \"Şaredariya Hezex\", replacing it with \"T.C. İdil Belediyesi\". Mezopotamya Agency reported that after public reaction the municipality put the bilingual sign back up, with Syriac added, late on the night of 19 December.",
+ "sources": [{"title": "Mezopotamya Agency: First move after joining AKP: Kurdish signs removed in Hezex", "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/332470"},
+             {"title": "Mezopotamya Agency: AKP'li Hezex belediyesi tepkiler üzerine Kürtçe tabelayı astı", "url": "https://mezopotamyaajansi.com/GENCLIK/content/view/332502"},
+             {"title": "Nûçe TV: Şaredariya Hezexê ya derbasî AKP'ê bûye tabelaya Kurdî rakir", "url": "https://nucetv.net/saredariya-hezexe-ya-derbasi-akpe-buye-tabelaya-kurdi-rakir"}]}
+]
