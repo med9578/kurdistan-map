@@ -763,6 +763,10 @@ Object.assign(STR.ku, {k_silence:"Bêdengkirina ziman û medyaya kurdî", ty_cen
 Object.assign(STR.ckb, {k_silence:"بێدەنگکردنی زمان و میدیای کوردی", ty_censorship:"سانسۆری میدیا یان ئینتەرنێت", "ty_language ban":"قەدەغەکردنی زمان یان هێماکانی کوردی", aO:"هێرشبەرانی تر", k_rights:"لەسێدارەدان، پەلامار، دەستگیرکردن، زیندان", ty_arrest:"دەستگیرکردن", ty_killing:"کوشتن", unconf:"پشتڕاست نەکراوەتەوە", k_mob:"هێرشی کۆمەڵ و گرووپی چەکدار", ty_execution:"لەسێدارەدان", "ty_custody death":"مردن یان ئەشکەنجە لە زینداندا", ty_raid:"پەلاماری توندوتیژ بۆ ماڵ", "ty_mob attack":"هێرشی خەڵک یان گرووپی چەکدار", "ty_property attack":"هێرش بۆ سەر گۆڕ یان موڵک"});
 Object.assign(STR.tr, {k_silence:"Kürtçenin ve Kürt medyasının susturulması", ty_censorship:"Medya veya internet sansürü", "ty_language ban":"Kürtçe veya Kürt sembollerine yasak", aO:"Diğer saldırganlar", k_rights:"İdam, baskın, gözaltı, cezaevi", ty_arrest:"Gözaltı ve tutuklama", ty_killing:"Öldürme", unconf:"Doğrulanmadı", k_mob:"Linç ve silahlı gruplar", ty_execution:"İdam", "ty_custody death":"Cezaevinde ölüm veya şiddet", ty_raid:"Şiddetli ev baskını", "ty_mob attack":"Linç veya silahlı grup saldırısı", "ty_property attack":"Mezara veya mülke saldırı"});
 Object.assign(STR.en, {k_silence:"Silencing Kurdish language and media", ty_censorship:"Media or internet censorship", "ty_language ban":"Ban on Kurdish language or symbols", aO:"Other attackers", k_rights:"Executions, raids, arrests, prison", ty_arrest:"Arrest or detention", ty_killing:"Killing", unconf:"Not confirmed", k_mob:"Mobs and armed groups", ty_execution:"Execution", "ty_custody death":"Death or abuse in custody", ty_raid:"Violent raid", "ty_mob attack":"Mob or armed group attack", "ty_property attack":"Attack on graves or property"});
+Object.assign(STR.ku, {ty_persecution:"Gazîkirin, gef an doz", "ty_border death":"Mirina kolberan (serma, ketin, rejîma sînor)", k_border:"Kolber û sînor"});
+Object.assign(STR.ckb, {ty_persecution:"بانگهێشتکردن، هەڕەشە یان دۆسیە", "ty_border death":"مردنی کۆڵبەر (سەرما، کەوتنەخوارەوە، ڕژێمی سنوور)", k_border:"کۆڵبەران و سنوور"});
+Object.assign(STR.tr, {ty_persecution:"Çağrı, tehdit veya kovuşturma", "ty_border death":"Kolber ölümü (soğuk, düşme, sınır rejimi)", k_border:"Kolberler ve sınır"});
+Object.assign(STR.en, {ty_persecution:"Summons, threats or prosecution", "ty_border death":"Kolbar death (cold, falls, the border regime)", k_border:"Kolbars and the border"});
 Object.assign(STR.ku, {lgTitle:"Nîşan", lgHide:"Nîşanan veşêre", lgWhat:"Çi qewimî", lg_air:"Êrîşên ji asîman", introKey:"Qutiya nîşanan li ser nexşeyê dibêje reng û wêne çi ne; li komekê bitikîne da ku hûrgilî bibînî.", wKey3:"Qutiya nîşanan li ser nexşeyê dibêje reng û wêne çi ne. Heke te ew girtibe, li «Nîşan» bitikîne."});
 Object.assign(STR.ckb, {lgTitle:"هێماکان", lgHide:"هێماکان بشارەوە", lgWhat:"چی ڕوویدا", lg_air:"هێرشی ئاسمانی", introKey:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین؛ لە گرووپێک بدە بۆ بینینی وردەکاری.", wKey3:"سندووقی هێماکان لەسەر نەخشەکە دەڵێت ڕەنگ و وێنەکان چین. ئەگەر داتخستبێت، لە «هێماکان» بدە."});
 Object.assign(STR.tr, {lgTitle:"Semboller", lgHide:"Sembolleri gizle", lgWhat:"Ne oldu", lg_air:"Hava saldırıları", introKey:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir; ayrıntı için bir gruba dokun.", wKey3:"Haritadaki semboller kutusu renklerin ve simgelerin anlamını gösterir. Kapattıysan «Semboller»e dokun."});
@@ -870,7 +874,7 @@ const ACTORS = {
   Other:{get label(){return T("aO")}, v:"--other"},
   Eco:{get label(){return T("aE")}, v:"--eco"}
 };
-const TYPES = {drone:"circle", airstrike:"triangle", missile:"triangle", artillery:"square", "ground assault":"square", "border shooting":"square", chemical:"star", massacre:"star", campaign:"ring", execution:"star", "custody death":"star", raid:"square", "mob attack":"square", "property attack":"square", arrest:"square", killing:"star", censorship:"square", "language ban":"square"};
+const TYPES = {drone:"circle", airstrike:"triangle", missile:"triangle", artillery:"square", "ground assault":"square", "border shooting":"square", chemical:"star", massacre:"star", campaign:"ring", execution:"star", "custody death":"star", raid:"square", "mob attack":"square", "property attack":"square", arrest:"square", killing:"star", censorship:"square", "language ban":"square", persecution:"square", "border death":"square"};
 const SHAPES = [["circle", "sh_circle"], ["triangle", "sh_triangle"], ["square", "sh_square"], ["star", "sh_star"], ["ring", "ty_campaign"]];
 const CATS = {"forest fire":1, deforestation:1, agriculture:1, water:1, infrastructure:1, dam:1, land:1};
 const PARTS = [
@@ -925,6 +929,8 @@ const ICON = {
   arrest:'<circle cx="7.5" cy="14.5" r="4.5"/><circle cx="16.5" cy="14.5" r="4.5"/><path d="M7.5 10V6.5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2V10"/>',
   killing:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="5"/><path d="m9.5 9.5 5 5M14.5 9.5l-5 5"/>',
   censorship:'<path d="M4 5h16v11H9l-5 4z"/><path d="M3 3l18 18"/>',
+  persecution:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  "border death":'<path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/>',
   "language ban":'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M3 3l18 18"/>',
   "forest fire":'<path class="f" d="M12 2c3.5 4.2 6.5 6.6 6.5 11.5a6.5 6.5 0 0 1-13 0c0-3 1.8-5 3.2-6.3 0 2.2 1 3.4 2.3 3.6-.2-3.2-.6-5.6 1-8.8z"/>',
   deforestation:'<path d="M5 21h14M8 21v-9h8v9"/><ellipse cx="12" cy="12" rx="4" ry="1.6"/><path d="M14 3.5 19.5 9 17.5 11 12 5.5z"/>',
@@ -936,7 +942,7 @@ const ICON = {
 };
 const subOf = d => d.layer === "Eco" ? d.category : d.type;
 const ico = (sub, color, size) => `<svg class="ico" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${(ICON[sub] || ICON.drone).replace(/class="f"/g, `fill="${color}" stroke="none"`)}</svg>`;
-const KINDS = [["drone", ["drone"]], ["air", ["airstrike", "missile"]], ["ground", ["artillery", "ground assault", "campaign"]], ["border", ["border shooting"]], ["mass", ["chemical", "massacre"]], ["rights", ["execution", "custody death", "raid", "arrest", "killing"]], ["mob", ["mob attack", "property attack"]], ["silence", ["censorship", "language ban"]], ["eco", null]];
+const KINDS = [["drone", ["drone"]], ["air", ["airstrike", "missile"]], ["ground", ["artillery", "ground assault", "campaign"]], ["border", ["border shooting", "border death"]], ["mass", ["chemical", "massacre"]], ["rights", ["execution", "custody death", "raid", "arrest", "persecution", "killing"]], ["mob", ["mob attack", "property attack"]], ["silence", ["censorship", "language ban"]], ["eco", null]];
 const kindGroup = d => d.layer === "Eco" ? "eco" : (KINDS.find(([, s]) => s && s.includes(d.type)) || ["ground"])[0];
 const KIND_ICON = {drone:"drone", air:"airstrike", ground:"artillery", border:"border shooting", mass:"massacre", rights:"execution", mob:"mob attack", silence:"language ban", eco:"forest fire"};
 
@@ -1291,7 +1297,7 @@ document.getElementById("paneY").addEventListener("click", e => {
 
 
 /* floating key: open after the welcome (first visit), remembered after that, hidden behind a sheet on phones */
-const LGROUPS = [["air", ["drone", "airstrike", "missile"], "lg_air"], ["ground", ["artillery", "ground assault", "campaign"], "k_ground"], ["border", ["border shooting"], "k_border"], ["mass", ["massacre", "chemical"], "k_mass"], ["rights", ["execution", "custody death", "raid", "arrest", "killing"], "k_rights"], ["mob", ["mob attack", "property attack"], "k_mob"], ["silence", ["censorship", "language ban"], "k_silence"], ["eco", null, "k_eco"]];
+const LGROUPS = [["air", ["drone", "airstrike", "missile"], "lg_air"], ["ground", ["artillery", "ground assault", "campaign"], "k_ground"], ["border", ["border shooting", "border death"], "k_border"], ["mass", ["massacre", "chemical"], "k_mass"], ["rights", ["execution", "custody death", "raid", "arrest", "persecution", "killing"], "k_rights"], ["mob", ["mob attack", "property attack"], "k_mob"], ["silence", ["censorship", "language ban"], "k_silence"], ["eco", null, "k_eco"]];
 const lgOpenGroups = new Set(["air"]);
 function renderLgFloat() {
   const who = ["Turkey", "Iran", "Syria", "Iraq", "USIL", "Other"].filter(l => DATA.some(d => d.layer === l));
