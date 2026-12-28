@@ -1,0 +1,126 @@
+[
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-21",
+  "actor": "Turkey",
+  "type": "raid",
+  "place": "Near the DEM Party Istanbul provincial office, Beyoğlu, Istanbul",
+  "governorate": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.035,
+  "lon": 28.977,
+  "summary": "Mezopotamya Agency reported that on the night of 21 December, as Hasan Kaya and Şiyar Akpınar walked home from the DEM Party's Istanbul provincial office in Beyoğlu, plainclothes police in an unmarked car blocked their way, tried to force them into the car without identifying themselves, beat them and detained them with their hands cuffed behind their backs; Şiyar's brother Sedat Akpınar, who intervened, was also beaten and detained. Their lawyer said the torture continued until their release and was recorded in hospital reports, and that a prosecutor asked two of them whether the PKK is a 'terrorist organisation'. On 22 December a Criminal Judgeship of Peace jailed Sedat Akpınar for 'resisting police' and released Kaya and Şiyar Akpınar under house arrest and a travel ban on 'organisation propaganda' and 'resisting police' accusations, which the lawyer said were based on anti-drug banners.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: İstanbul'da 2 genç darp edilerek gözaltına alındı",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332680"
+   },
+   {
+    "title": "Mezopotamya Agency: Darp edilerek gözaltına alınan gençlerden biri tutuklandı",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332774"
+   },
+   {
+    "title": "Mezopotamya Agency: Dosya gözaltından sonra oluşturuldu, uyuşturucu karşıtı pankarta ‘örgüt propagandası’ suçlaması",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332908"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-22",
+  "actor": "Turkey",
+  "type": "custody death",
+  "place": "Sincan No. 2 F-Type Closed Prison, Sincan, Enqere (Ankara)",
+  "governorate": "Ankara",
+  "country": "Turkey",
+  "lat": 39.97,
+  "lon": 32.58,
+  "summary": "Mezopotamya Agency reported that DEM Party Amed MP Sevilay Çelenk told the Turkish parliament on 22 December that Kobanê case prisoners Alp Altınörs and İsmail Şengül, former members of the HDP's central executive board held in Sincan No. 2 F-Type Closed Prison, are being systematically harassed and mistreated by a group of guards led by one guard, and that most recently, on the Sunday before her speech, sewage water was deliberately directed into their exercise yard. The account rests on the MP's statement; no response from the prison was reported. Date is the date of the speech.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Kobanê tutsaklarına sistematik taciz: 90'ları aratmayan muameleler son bulmalı",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332780"
+   }
+  ],
+  "unconfirmed": true
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-02",
+  "actor": "Iran",
+  "type": "censorship",
+  "place": "Îlam (Ilam) province",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.637,
+  "lon": 46.423,
+  "summary": "Kurdpa reported on 21 December that between 14 November and 2 December 2026 at least six local news websites in Îlam province were barred from operating 'until further notice' by judicial order after criticising officials over the 14 November crash of a bus carrying employees of the Dehloran petro-refining company, which killed 13 people: Akhbar-e Nab (Ilam Qalam) on 14 November, Ilamian and Motalebegaran-e Ostan-e Ilam on 17 November, Donyay-e Ilam on 24 November, Vira (Asr-e Ilam) on 2 December and Ilam-Ban on 3 December. Kurdpa said the order was given orally by Îlam prosecutor Abdolvahhab Bakhshandeh and passed on by phone through the cyber police (FATA), and that the Îlam judiciary confirmed on 18 November that cases had been opened on possible charges including 'publication of falsehoods'. Kurdpa gives the span as 14 November to 2 December, though it dates the Ilam-Ban closure to 3 December.",
+  "sources": [
+   {
+    "title": "Kurdpa: One Month After Protests Over the Deaths of 13 People in a Fatal Overturn: Continued Crackdown with 48 Arrests, Shutdown of 6 Media Outlets, and 9 Judicial Actions",
+    "url": "https://kurdpa.net/en/news/2026-12-22-61931"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-18",
+  "actor": "Other",
+  "type": "persecution",
+  "place": "Sêmalka–Fîşxabûr (Semalka–Faysh Khabur) border crossing, Dêrik (al-Malikiyah)",
+  "governorate": "Al-Hasakah",
+  "country": "Syria",
+  "lat": 37.09,
+  "lon": 42.38,
+  "summary": "ANF, citing the ANHA news agency, reported on 18 December that Hamoud al-Hamud, head of the Sêmalka–Fîşxabûr border crossing on the Syrian–Iraqi state border, relieved ten Kurdish employees of their duties and gave key posts to personnel from Idlib and other Syrian provinces. He had first moved long-serving staff to unrelated departments such as video surveillance and told them to accept or leave; all ten removed were Kurdish. Employees told ANHA there had been no complaints about their work and called on the bodies responsible for the integration process to suspend the decisions. The source does not say which authority the crossing's management answers to. Date is the report date.",
+  "sources": [
+   {
+    "title": "ANF: Kurdish employees at Semalka border crossing replaced by personnel from Idlib",
+    "url": "https://english.anf-news.com/rojava-syria/kurdish-employees-at-semalka-border-crossing-replaced-by-personnel-from-idlib-88700"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-20",
+  "actor": "Turkey",
+  "type": "persecution",
+  "place": "Nenyas rural neighbourhood, Licê (Lice), Amed (Diyarbakır)",
+  "governorate": "Diyarbakır",
+  "country": "Turkey",
+  "lat": 38.46,
+  "lon": 40.65,
+  "summary": "Mezopotamya Agency reported on 20 December that prosecutors decided not to prosecute over the death of Mehmet Yıldırım, killed during a Turkish gendarmerie raid in the rural Nenyas neighbourhood of Licê on 24 May 2024. His wife Sevim Yıldırım had filed a complaint of intentional killing by exceeding the use of force and misconduct; more than two years later the prosecutor's office ruled the intervention lawful, claiming Yıldırım had fired at the gendarmes and that gunshot residue was found on him, and said there was not enough evidence of a crime. Lawyer Mehdi Özdemir appealed to the Criminal Judgeship of Peace, saying the decision relied mainly on gendarmerie reports and did not examine how the lethal force was used. Date is the report date; the decision date was not given.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Askerlerin katlettiği Yıldırım soruşturmasında karar: Takipsizlik",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332522"
+   }
+  ]
+ }
+]
