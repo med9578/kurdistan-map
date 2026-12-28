@@ -1,0 +1,485 @@
+[
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-20",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Bokan (Bukan)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 36.52,
+  "lon": 46.21,
+  "summary": "Hengaw, Kurdpa and the Kurdistan Human Rights Network (KHRN) reported that Iranian Intelligence Ministry forces raided the family home of Ali Aghapour, a Kurd from Bokan, on the evening of 20 December without a warrant, arrested him violently, seized his vehicle and some personal belongings, and took him to an undisclosed location. No reason for the arrest, charge or place of detention had been given.",
+  "sources": [
+   {
+    "title": "Hengaw: Security forces arrest Ali Aghapour, seize his vehicle in Bukan",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-21-18493"
+   },
+   {
+    "title": "Kurdpa: Bukan: Arbitrary Arrest of Ali Aghapour by Security Forces and Transfer to an Undisclosed Location",
+    "url": "https://kurdpa.net/en/news/2026-12-22-61929"
+   },
+   {
+    "title": "KHRN: Security forces arrest four Kurdish citizens in Bukan",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/21/security-forces-arrest-four-kurdish-citizens-in-bukan"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-21",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Mirabad district, Bokan (Bukan)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 36.53,
+  "lon": 46.21,
+  "summary": "Hengaw, Kurdpa, KHRN, Rudaw and ANF reported that Iranian Intelligence Ministry forces raided the workplace of three Kurdish brothers from Kanirash village, Naser (Kamal) Naseri, Ahmad Naseri and Mohammad Naseri, in Bokan's Mirabad district at about 11:00 on 21 December, arrested them without a warrant and took them to an undisclosed location. Naser Naseri is a volunteer Kurdish-language instructor at the Bayan Kurdish Language and Literature Institute and has been arrested and convicted before. The reasons for the arrests and their whereabouts were not known, and Kurdpa said they had no access to a lawyer or family visits. Rudaw noted the arrests came a week before the anniversary of the January 2026 protests.",
+  "sources": [
+   {
+    "title": "Hengaw: Kurdish language instructor and his two brothers arrested in Bukan",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-21-18491"
+   },
+   {
+    "title": "Kurdpa: Bukan: Arbitrary Arrest of Three Kurdish Brothers",
+    "url": "https://kurdpa.net/en/news/2026-12-22-61928"
+   },
+   {
+    "title": "KHRN: Security forces arrest four Kurdish citizens in Bukan",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/21/security-forces-arrest-four-kurdish-citizens-in-bukan"
+   },
+   {
+    "title": "Rudaw: Iran arrests three Kurdish brothers ahead of January protest anniversary",
+    "url": "https://www.rudaw.net/english/categories/iran/1080706/iran-arrests-three-kurdish-brothers-ahead-of-january-protest-anniversary"
+   },
+   {
+    "title": "ANF: Iranian regime arrests four Kurds in Bukan",
+    "url": "https://english.anf-news.com/kurdistan/iranian-regime-arrests-four-kurds-in-bukan-88763"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-26",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Sine (Sanandaj) Central Prison, Sine (Sanandaj)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 35.31,
+  "lon": 47.0,
+  "summary": "Hengaw, KHRN and ANF reported that Kurdish civil activist Baran Saedi, 46, a former political prisoner and member of the justice-seeking mothers in Sine, was arrested on 26 December when she appeared, as summoned, before the sentence-enforcement branch in Sine, and was taken to the women's ward of Sine Central Prison (KHRN: Sine Women's Prison) to serve a five-year sentence. Branch 4 of the Kurdistan Province Court of Appeals gave her the sentence, which KHRN said was on the charge of 'forming an illegal group', after the Ministry of Intelligence appealed the three-month sentences she and Leila Pashaei had received over organising a 2025 International Women's Day event. A day earlier, women's, civil and trade union activists in Kurdistan called for both sentences to be overturned.",
+  "sources": [
+   {
+    "title": "Hengaw: Kurdish activist Baran Saedi arrested to serve five-year prison sentence",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-26-18516"
+   },
+   {
+    "title": "KHRN: Kurdish civil rights activist Baran Saedi transferred to Sanandaj Women’s Prison to serve five-year sentence",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/26/kurdish-civil-rights-activist-baran-saedi-transferred-to-sanandaj-womens-prison-to-serve-five-year-sentence"
+   },
+   {
+    "title": "ANF: Kurdish civil rights activist transferred to Sanandaj Women’s Prison to serve five-year sentence",
+    "url": "https://english.anf-news.com/kurdistan/kurdish-civil-rights-activist-transferred-to-sanandaj-women-s-prison-to-serve-five-year-sentence-88827"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-07-27",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Security detention facility, Ûrmiye (Urmia)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 37.55,
+  "lon": 45.07,
+  "summary": "Hengaw reported on 23 December that Iranian security forces arrested Nima Rasoulzadeh, a Kurdish man from Gavmish Goli village in Miandoab county, without a warrant on 27 July and have held him for 149 days in a security detention facility in Ûrmiye, with no lawyer, family visits or any communication. He is married with a six-month-old child, and his family's repeated inquiries have brought no information about his condition or legal status. First reported on 23 December.",
+  "sources": [
+   {
+    "title": "Hengaw: Kurdish father Nima Rasoulzadeh remains in legal limbo after 149 days",
+    "url": "https://hengaw.org/en/content/news-detention-2026-12-23-18499"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-20",
+  "actor": "Iran",
+  "type": "arrest",
+  "place": "Bane (Baneh) Prison, Bane (Baneh)",
+  "governorate": "Kurdistan",
+  "country": "Iran",
+  "lat": 36.0,
+  "lon": 45.89,
+  "summary": "Kurdpa reported that on 20 December Yousef Rahimi, head of the Hazha cultural and literary association in Bane, which teaches Kurdish language and literature, was transferred again, from Seqiz (Saqqez) Prison back to Bane Prison, after more than 89 days of detention without any reason given. Kurdpa said he was arrested in a warrantless raid on his home on 23 September, has been denied a lawyer, visits and contact with his family, and was earlier pressured to make forced confessions; the purpose of the transfer was unclear.",
+  "sources": [
+   {
+    "title": "Kurdpa: Baneh: 3 Months of Detention and Legal Limbo for Yousef Rahimi",
+    "url": "https://kurdpa.net/en/news/2026-12-20-61918"
+   },
+   {
+    "title": "Kurdpa: بانە؛ ٣ مانگ دەسبەسەرکردن و چارەنووسی نادیاری یووسف ڕەحیمی",
+    "url": "https://kurdpa.net/news/2026-12-23-61935"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-20",
+  "actor": "Iran",
+  "type": "raid",
+  "place": "Îlam (Ilam)",
+  "governorate": "Ilam",
+  "country": "Iran",
+  "lat": 33.637,
+  "lon": 46.423,
+  "summary": "Kurdpa reported that on 20 December security forces raided the home of Jalal Faramarzi, a teacher and trade union activist in Îlam, without a warrant, searched it, confiscated his laptop, mobile phones and some of his books, and interrogated him until the evening. Kurdpa said a new security case has been opened against him, citing his protest posts on social media and his support for victims' families, and he is awaiting a court date. He was earlier given a five-year suspended sentence over the Jin, Jiyan, Azadî protests and was summoned and interrogated by IRGC Intelligence in January 2026.",
+  "sources": [
+   {
+    "title": "Kurdpa: Ilam: Continued Pressure on Jalal Faramarzi, Teacher and Trade Union Activist",
+    "url": "https://kurdpa.net/en/news/2026-12-24-61946"
+   },
+   {
+    "title": "Kurdpa: ئیلام؛ بەردەوامیی گوشارەکان لەسەر جەلال فەرامەرزی",
+    "url": "https://kurdpa.net/news/2026-12-25-61955"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-23",
+  "actor": "Iran",
+  "type": "custody death",
+  "place": "Ershad Ward, Ûrmiye (Urmia) Central Prison, Ûrmiye (Urmia)",
+  "governorate": "West Azerbaijan",
+  "country": "Iran",
+  "lat": 37.55,
+  "lon": 45.07,
+  "summary": "The Kurdistan Human Rights Network (KHRN), followed by ANF, reported on 23 December, citing families of Kurdish political prisoners, that at least 50 political prisoners and prisoners of conscience in the overcrowded Ershad (security) Ward of Ûrmiye Central Prison have caught influenza, some seriously, and several have scabies and other skin diseases, while prison officials refuse treatment. The ward's four rooms, built for about 45 people, now hold at least 81. Guards refused to take many sick prisoners to the infirmary, those who saw the doctor got only painkillers, and visiting-hall officials refused medicine families brought on prescription. Visits had been banned weeks earlier on the pretext of an influenza outbreak. Date is the report date; nobody was reported dead.",
+  "sources": [
+   {
+    "title": "KHRN: Flu, skin diseases spread among political prisoners in Orumiyeh",
+    "url": "https://kurdistanhumanrights.org/en/news/2026/12/23/flu-skin-diseases-spread-among-political-prisoners-in-orumiyeh"
+   },
+   {
+    "title": "ANF: Flu, skin diseases spread among political prisoners in Urmia",
+    "url": "https://english.anf-news.com/kurdistan/flu-skin-diseases-spread-among-political-prisoners-in-urmia-88783"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-25",
+  "actor": "Iran",
+  "type": "persecution",
+  "place": "Yazd Central Prison, Yazd",
+  "governorate": "Yazd",
+  "country": "Iran",
+  "lat": 31.9,
+  "lon": 54.37,
+  "summary": "Mezopotamya Agency and ANF reported, citing the Free Women's Society of Eastern Kurdistan (KJAR), that the administration of Yazd Central Prison is seeking to move Kurdish political prisoner Zeynab Jalalian, held for nearly 19 years and serving a life sentence, out of the general ward into solitary confinement, citing the political nature of her case. She is the only woman political prisoner in the prison, about 1,400 km from her family. ANF quoted her as telling officials they would have to take her dead body. Date is the report date; it was not reported whether the transfer had been carried out.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Kurdish prisoner Zeynep Celaliyan faces transfer to solitary confinement in Iran",
+    "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/333050"
+   },
+   {
+    "title": "ANF: KJAR denounces increasing pressure and rights violations against Zeynab Jalalian",
+    "url": "https://english.anf-news.com/kurdistan/kjar-denounces-increasing-pressure-and-rights-violations-against-zeynab-jalalian-88810"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-22",
+  "actor": "Turkey",
+  "type": "arrest",
+  "place": "Midyad (Midyat), Mêrdîn (Mardin)",
+  "governorate": "Mardin",
+  "country": "Turkey",
+  "lat": 37.42,
+  "lon": 41.34,
+  "summary": "Mezopotamya Agency and ANF reported that on 22 December the Midyat 1st Criminal Court of First Instance sentenced Kurdish journalist Öznur Değer, news director of the women's news agency JINNEWS, to 1 year, 2 months and 17 days in prison on a charge of 'insulting a public official', refusing to suspend the sentence or defer the verdict. The case arose from her reaction to sexist remarks by police while she was reporting on a women's march to the condolence tent in Midyad for journalist Cihan Bilgin, killed in a Turkish state drone strike in Syria, on 22 December 2024. Her lawyers said the evidence did not support the prosecution.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Gazeteci Öznur Değer’e ceza",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332711"
+   },
+   {
+    "title": "ANF: Journalist Öznur Değer sentenced to more than a year in prison",
+    "url": "https://english.anf-news.com/news/journalist-Oznur-deger-sentenced-to-more-than-a-year-in-prison-88767"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-22",
+  "actor": "Turkey",
+  "type": "arrest",
+  "place": "Mêrdîn (Mardin)",
+  "governorate": "Mardin",
+  "country": "Turkey",
+  "lat": 37.31,
+  "lon": 40.74,
+  "summary": "Mezopotamya Agency and ANF reported that on 22 December the Mardin 2nd High Criminal Court sentenced Diyar Koç to 13 years and 6 months in prison: 7 years 6 months for 'membership of an organisation', 2 years for 'propaganda' and 4 years for 'entering a military forbidden zone'. Koç was detained with torture at the Qamişlo border during a march in Nisêbîn (Nusaybin) on 20 January that Mezopotamya Agency described as a protest against 'attacks on Rojava'; Mezopotamya Agency said he suffered a brain haemorrhage and fractures and needed skull surgery. His lawyer said there was no concrete evidence for the charges and that they would appeal.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Sınırda işkence edilen Diyar Koç’a 13 yıl 6 ay hapis cezası",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332752"
+   },
+   {
+    "title": "ANF: Tortured and arrested during protests for Rojava, Koç sentenced to 13 years and 6 months in prison",
+    "url": "https://english.anf-news.com/kurdistan/tortured-and-arrested-during-protests-for-rojava-koc-sentenced-to-13-years-and-6-months-in-prison-88770"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-19",
+  "actor": "Turkey",
+  "type": "language ban",
+  "place": "Grand National Assembly, Enqere (Ankara)",
+  "governorate": "Ankara",
+  "country": "Turkey",
+  "lat": 39.9116,
+  "lon": 32.8513,
+  "summary": "Mezopotamya Agency reported on 20 December that the Kurdish words 'Behra Wanê' (Lake Wan) were censored for a second time in the Turkish parliament's official minutes. DEM Party Wan MP Mahmut Dindar had used them in the 14 December budget debate, where they were entered in the minutes as an asterisk; when he protested this in a speech on 19 December, spelling the words out letter by letter, they were again censored in the minutes, and Meclis TV cut that part of his reply from the video it sent to the DEM Party.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Meclis’te ‘Behra Wanê’ ifadesine çifte sansür",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332550"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-24",
+  "actor": "Turkey",
+  "type": "censorship",
+  "place": "Cizîr (Cizre), Şirnex (Şırnak)",
+  "governorate": "Şırnak",
+  "country": "Turkey",
+  "lat": 37.33,
+  "lon": 42.19,
+  "summary": "Mezopotamya Agency reported on 24 December that the Cizre Chief Public Prosecutor's Office opened an investigation into Adil Atlan's book 'Kurdish Political Struggle from Şêx Seîd to Today' for alleged 'PKK propaganda', and that a report sent to the Şırnak Chief Public Prosecutor's Office on 27 September asked for the book to be confiscated and its distribution stopped. A detention order was issued for Atlan, who lives in exile in Europe and did not answer the summons. Atlan said the book covers about 100 years of Kurdish political history and state policies of denial and assimilation. Date is the report date.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Şêx Seîd kitabına ‘PKK propagandası’ soruşturması",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332893"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-23",
+  "actor": "Turkey",
+  "category": "deforestation",
+  "place": "Gabar mountain, Şirnex (Şırnak)",
+  "governorate": "Şırnak",
+  "country": "Turkey",
+  "lat": 37.55,
+  "lon": 41.9,
+  "summary": "Mezopotamya Agency reported on 23 December that footage shows the felling of century-old oaks on Mount Gabar continuing despite objections, carried out by village guards under the supervision of Turkish soldiers in an area reachable only through a military checkpoint, with dozens of truckloads of timber taken out every day and trucks filmed carrying it through Cizîr (Cizre) to other cities. The agency said oil-exploration drilling has polluted groundwater and dynamite has been used to open roads, leaving dense forests close to vanishing.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Gabar ve Bagok’ta ağaç kıyımının sürdüğü görüntülerle açığa çıktı",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332842"
+   }
+  ]
+ },
+ {
+  "record": "ecocide",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-23",
+  "actor": "Other",
+  "category": "deforestation",
+  "place": "Bamilmil hamlet, Bazarê, Mount Bagok, Nisêbîn (Nusaybin), Mêrdîn (Mardin)",
+  "governorate": "Mardin",
+  "country": "Turkey",
+  "lat": 37.2,
+  "lon": 41.25,
+  "summary": "Mezopotamya Agency reported on 23 December that tree felling has spread to Mount Bagok, where hundreds of oak trees were cut in the Bamilmil hamlet of rural Bazarê neighbourhood in Nisêbîn over several days despite objections, with footage showing the cut trees stacked on tractors. The agency did not say who was cutting the trees.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Gabar ve Bagok’ta ağaç kıyımının sürdüğü görüntülerle açığa çıktı",
+    "url": "https://mezopotamyaajansi.com/tum-haberler/content/view/332842"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-26",
+  "actor": "Turkey",
+  "type": "persecution",
+  "place": "Kırşehir Prison, Kırşehir",
+  "governorate": "Kırşehir",
+  "country": "Turkey",
+  "lat": 39.15,
+  "lon": 34.16,
+  "summary": "Mezopotamya Agency reported on 26 December that the sister and legal guardian of Kurdish political prisoner Sebahattin Nergiz, from Mûş, is barred from visiting him in Kırşehir Prison, and his parents cannot make the journey because of their health. Arrested in Mûş in 2016 and sentenced to 16 years, he was moved from Mûş to Tokat and then Kırşehir, which his mother called part of a policy of sending prisoners far from their families; she said he is held alone in a cell and has had no treatment for eye and stomach problems that began after a hunger strike. Date is the report date.",
+  "sources": [
+   {
+    "title": "Mezopotamya Agency: Parents unable to visit imprisoned son held far from home",
+    "url": "https://mezopotamyaajansi.com/en/ALL-NEWS/content/view/333103"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-24",
+  "actor": "Iraq",
+  "type": "language ban",
+  "place": "Shorija, Barutkhana, Sarchinar and Rahimawa neighbourhoods, Kerkûk (Kirkuk)",
+  "governorate": "Kirkuk",
+  "country": "Iraq",
+  "lat": 35.47,
+  "lon": 44.39,
+  "summary": "Kurdistan24 and Rojnews reported that on 24 December Iraqi state security forces in Kerkûk, on an order from the Kirkuk Operations Command circulated to all police stations, began a campaign to take down Kurdistan flags from streets, poles, trees and houses in Kurdish neighbourhoods, starting in Shorija, where young people had raised them for Kurdistan Flag Day, and moving to Barutkhana, Sarchinar and Rahimawa. Residents told Kurdistan24 the force of police, army and Interior Ministry intelligence pushed people, deleted videos from the phones of those filming, and ordered Kurdish police officers to remove the flags themselves, while flags of armed groups and other nationalities were left untouched. The KDP's Kerkûk branch called the campaign unconstitutional. The flag has been banned in the city since October 2017.",
+  "sources": [
+   {
+    "title": "Kurdistan24: Kirkuk: Security Forces Remove Kurdistan Flags",
+    "url": "https://www.kurdistan24.net/en/story/962520"
+   },
+   {
+    "title": "Rojnews: بە فەرمانێکی سەربازی داگرتنی ئاڵای هەرێمی کوردستان لە کەرکووک دەستیپێکرد",
+    "url": "https://rojnews.news/ckb/bae-faermnykhy-saerbzy-dgrtny-yly"
+   },
+   {
+    "title": "Kurdistan24: KDP Insists Flag Removals Cannot Change Kirkuk's Identity",
+    "url": "https://www.kurdistan24.net/en/story/962776"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": null,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-24",
+  "actor": "Iraq",
+  "type": "arrest",
+  "place": "Kerkûk (Kirkuk)",
+  "governorate": "Kirkuk",
+  "country": "Iraq",
+  "lat": 35.47,
+  "lon": 44.39,
+  "summary": "Kurdistan24 reported that on 24 December a force reportedly made up of National Security and intelligence personnel arrested Ismail Tahir, a Kurdish shopping-mall owner in Kerkûk, over a Kurdistan flag displayed at his mall on Flag Day; another force then entered the mall and seized its surveillance cameras. Kurdistan24 said Kurdish citizens who had raised the flag were also being questioned and detained, and Rojnews' correspondent reported that a Kurdish citizen was arrested for raising the flag. A Kerkûk provincial council member called his treatment unacceptable.",
+  "sources": [
+   {
+    "title": "Kurdistan24: Kirkuk Security Forces Intensify Crackdown on Kurdistan Flag, Arrest Kurdish Citizen",
+    "url": "https://www.kurdistan24.net/en/story/962549"
+   },
+   {
+    "title": "Rojnews: بە فەرمانێکی سەربازی داگرتنی ئاڵای هەرێمی کوردستان لە کەرکووک دەستیپێکرد",
+    "url": "https://rojnews.news/ckb/bae-faermnykhy-saerbzy-dgrtny-yly"
+   }
+  ]
+ },
+ {
+  "record": "attack",
+  "killed": 2,
+  "injured": null,
+  "civilian": null,
+  "impact": null,
+  "precision": "approximate",
+  "date": "2026-12-26",
+  "actor": "Syria",
+  "type": "custody death",
+  "place": "Al-Rai (Çobanbey) Prison, Heleb (Aleppo) countryside",
+  "governorate": "Aleppo",
+  "country": "Syria",
+  "lat": 36.54,
+  "lon": 37.43,
+  "summary": "Hawar News (ANHA) reported, citing the Bonn-based Kurdish Lawyers' Union, that two deaths have been documented inside Al-Rai Prison, where detainees from Efrîn (Afrin), including 24 women and seven children, are held under the Syrian transitional government; the union said the circumstances need an independent investigation. It said testimonies point to arbitrary detention, torture, extortion, denial of medical care, ethnic and religious discrimination, including banning detainees from speaking Kurdish and pressuring Yazidi detainees over their faith. ANHA also cited Khaled Hanan saying his detained sister Wisal Hanan and other women were beaten, tortured and given electric shocks. The dates and identities of the two dead were not given. Date is the report date.",
+  "sources": [
+   {
+    "title": "Hawar News: Hundreds remain behind bars in Al-Rai, Hasiyah and Afrin Prisons",
+    "url": "https://hawarnews.com/en/hundreds-remain-behind-bars-in-al-rai-hasiyah-and-afrin-prisons"
+   }
+  ],
+  "unconfirmed": true
+ }
+]
